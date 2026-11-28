@@ -1,12 +1,12 @@
-/* Local full-size links and mobile alternatives; no external dependencies. */
+/* Local mobile illustration alternatives; no external dependencies. */
 (function () {
   const variants = new Set(["listening-moods.svg", "rediscovery-signals.svg", "musical-connections.svg"]);
   function prepareFigures() {
     document.querySelectorAll("figure.guide-figure").forEach(function (figure) {
-      if (figure.dataset.zoomReady) return;
+      if (figure.dataset.variantsReady) return;
       const image = figure.querySelector("img");
       if (!image) return;
-      figure.dataset.zoomReady = "true";
+      figure.dataset.variantsReady = "true";
       const full = image.getAttribute("src");
       if (variants.has(full.split("/").pop())) {
         const mobile = image.cloneNode(false);
@@ -17,14 +17,6 @@
         figure.classList.add("figure-has-mobile");
         image.after(mobile);
       }
-      const link = document.createElement("a");
-      link.className = "figure-zoom";
-      link.href = full;
-      link.target = "_blank";
-      link.rel = "noopener";
-      link.textContent = "View full-size illustration";
-      link.setAttribute("aria-label", "View full-size illustration: " + image.alt + " (opens in a new tab)");
-      figure.append(link);
     });
   }
   if (typeof document$ !== "undefined") document$.subscribe(prepareFigures);

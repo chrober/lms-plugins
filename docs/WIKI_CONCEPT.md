@@ -732,7 +732,7 @@ This is the concept and editorial plan, not the published documentation. The cha
 
 ## Implementation revision: scenario-led guide
 
-The implemented guide uses 14 pages rather than the original 13-page plan: seasonal and mood-specific virtual libraries have a dedicated article. The homepage headline is “Get more out of your music collection”; the listening scenarios come before the technical ecosystem. The installation instructions precede optional server and player choices. Full-size illustration links and selected narrow-screen SVG variants complement the existing artwork. The documentation remains a GitHub Pages project, not a Wiki.
+The implemented guide uses 14 pages rather than the original 13-page plan: seasonal and mood-specific virtual libraries have a dedicated article. The homepage headline is “Get more out of your music collection”; the listening scenarios come before the technical ecosystem. The installation instructions precede optional server and player choices. Selected narrow-screen SVG variants complement the existing artwork; figures do not display separate enlargement links. The documentation remains a GitHub Pages project, not a Wiki.
 
 
 ### Approved original raster artwork

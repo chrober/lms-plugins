@@ -12,7 +12,7 @@
 .md-typeset figure.guide-figure figcaption { max-width: 100%; font-style: normal; font-size: .75rem; color: var(--md-default-fg-color--light); margin-top: .55rem; text-align: left; }
 .md-typeset .callout { border-left: .2rem solid var(--md-accent-fg-color); padding: .3rem .85rem; margin: 1.2rem 0; }
 
-/* Scenario-led home and accessible figure enlargement. */
+/* Scenario-led home. */
 .md-typeset .guide-hero { padding: 1.4rem; border-radius: .75rem; background: var(--md-code-bg-color); border: 1px solid var(--md-default-fg-color--lightest); }
 .md-typeset .guide-hero .eyebrow { margin-top: 0; }
 .md-typeset .scenario-grid { grid-template-columns: repeat(auto-fit,minmax(min(100%,13rem),1fr)); }
@@ -26,9 +26,7 @@
 .md-typeset .scenario-symbol--season { --scenario-icon: url("../images/home-season.png"); }
 .md-typeset .scenario-symbol--portable { --scenario-icon: url("../images/home-portable.png"); }
 
-/* Native full-size links and mobile alternatives. */
-.md-typeset .figure-zoom { display: inline-flex; align-items: center; gap: .3em; font-size: .75rem; margin-top: .5rem; }
-.md-typeset .figure-zoom::before { content: '⊕'; font-size: 1.1em; }
+/* Mobile illustration alternatives. */
 .md-typeset .figure-mobile { display: none !important; }
 @media screen and (max-width: 600px) {
   .md-typeset .figure-has-mobile img.figure-desktop { display: none; }
@@ -37,4 +35,3 @@
   .md-typeset .guide-hero .md-button { margin-bottom: .35rem; }
 }
 [data-md-color-scheme="slate"] .md-typeset .guide-figure img { border: 1px solid var(--md-default-fg-color--lightest); background: #e6ebe8; }
-.md-typeset .guide-figure a:focus-visible { outline: 2px solid var(--md-accent-fg-color); outline-offset: 3px; }
