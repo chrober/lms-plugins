@@ -13,7 +13,7 @@ hide:
 
 - **Sound first** — Bliss analyzes the music itself, finding songs that fit together beyond artist names and genre tags.
 - **Personal to you** — use your listening history, musical preferences and optional artist and track relationships to guide your mixes.
-- **Lightweight by design** — modest CPU and memory requirements; the entire plugin collection runs smoothly on the author's Raspberry Pi 4.
+- **Lightweight by design** — modest CPU and memory requirements; the entire plugin collection runs smoothly on a Raspberry Pi 4.
 - **Local and under your control** — keep your music, analysis and listening history on your server. Once prepared, sound-based mixes and local guidance work offline, without a cloud recommendation service.
 
 [Explore what you can do](#what-would-you-like-to-do){ .md-button .md-button--primary }
