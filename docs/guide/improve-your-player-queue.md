@@ -13,7 +13,7 @@ Sometimes you don't want to create a new playlist or interrupt the music. You si
 
 **What you need:** Bliss Mixer with completed analysis, Better Call Bliss and a player with a suitable queue containing at least two local tracks in the selected source scope.
 
-1. In **Extras → Better Call Bliss**, select a player queue as the source.
+1. In <span class="settings-path"><span class="settings-segment">Extras</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Better Call Bliss</span></span>, select a player queue as the source.
 2. Choose **Use only upcoming tracks**. The editor captures a snapshot when the job starts.
 3. Choose the order and addition options — for example, optimize the order with no additions.
 4. Generate a **Preview** and review the result.

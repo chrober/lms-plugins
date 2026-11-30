@@ -48,7 +48,7 @@ An album is treated as a complete destination in disc and track order. The plugi
 The diagrams show possible routes, not guaranteed numbers of intermediates. Depending on your settings and the music, a suitable route may need no bridges, several, or may not be feasible. Repeat rules and your selected candidate library still matter. If the job fails or queue validation fails, it does not apply the proposed route.
 
 !!! tip "Choose the action, not the algorithm"
-    Start with the saved defaults. You can later change the number of intermediate tracks or automatic route settings on the Better Call Bliss settings page. The detour uses one shared intermediate-track budget for both legs.
+    Start with the saved defaults. You can later change the number of intermediate tracks or automatic route settings in <span class="settings-path"><span class="settings-segment">Better Call Bliss</span></span>. The detour uses one shared intermediate-track budget for both legs.
 
 [Improve your player queue manually](improve-your-player-queue.md) · [Explore Last.fm guidance](explore-musical-connections.md)
 

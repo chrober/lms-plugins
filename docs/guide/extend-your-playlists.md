@@ -24,9 +24,9 @@ Unlike inserting a fixed number of bridges between each pair of songs, extension
 
 **What you need:** Bliss Mixer with completed analysis and Better Call Bliss. See [installation](getting-started.md#install-the-collection).
 
-1. Open **Extras → Better Call Bliss** and select a saved playlist.
-2. Under **Source-track order**, choose **Optimize source order** if you are happy for your songs to move, or **Preserve source order and fill gaps** if their sequence matters.
-3. Under **Additional tracks**, choose **Extend playlist**.
+1. Open <span class="settings-path"><span class="settings-segment">Extras</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Better Call Bliss</span></span> and select a saved playlist.
+2. Under <span class="settings-path"><span class="settings-segment">Better Call Bliss</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Source-track order</span></span>, choose **Optimize source order** if you are happy for your songs to move, or **Preserve source order and fill gaps** if their sequence matters.
+3. Under <span class="settings-path"><span class="settings-segment">Better Call Bliss</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Additional tracks</span></span>, choose **Extend playlist**.
 4. Choose **Reach a target duration** and enter 120 minutes. Set the shorter and longer tolerances to suit your plans. With the default 10% on each side, the acceptable duration is 1 hour 48 minutes to 2 hours 12 minutes.
 5. Run **Preview**, review the actual duration, new tracks and order, then save a new playlist or send the result to your player.
 

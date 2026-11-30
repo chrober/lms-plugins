@@ -32,7 +32,7 @@ A browsing library in Material Skin and the library assigned to a player are two
 
 **What you need:** Bliss Mixer with completed analysis, Material Skin, Bliss Mixer Lab and at least one virtual library. Virtual Library Creator is recommended but not necessary if your libraries already exist.
 
-1. Create a library such as **Christmas** in **Extras → Virtual Library Creator**, with appropriate genre, tag or other selection criteria. Enable it and let Lyrion create the view.
+1. Create a library such as **Christmas** in <span class="settings-path"><span class="settings-segment">Extras</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Virtual Library Creator</span></span>, with appropriate genre, tag or other selection criteria. Enable it and let Lyrion create the view.
 2. Open <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material and player libraries</span></span>. If Material's own player-library setting is enabled, the Lab controls are disabled and show a link to the Material Skin settings. Follow that link, disable the conflicting setting and return to Lab settings.
 3. Set <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material and player libraries</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material player-library synchronization</span></span> to **Synchronize in both directions**. This makes the library picker update the player and lets Material follow the player's library when switching players.
 4. Save the settings and reload each Material client.
@@ -59,7 +59,7 @@ This is a manual, library-specific preference, not a calendar-based switch. Make
 
 ## Try it with playlists and different rooms
 
-Better Call Bliss also understands virtual libraries for new additions. The editor's initial **Candidate library** follows the active Material library when available, then the active player's assigned library. You can select a different candidate library explicitly. For route actions, the library context restricts newly added tracks; existing source tracks and explicitly chosen destinations are distinct from these additions.
+Better Call Bliss also understands virtual libraries for new additions. The editor's initial <span class="settings-path"><span class="settings-segment">Better Call Bliss</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Candidate library</span></span> follows the active Material library when available, then the active player's assigned library. You can select a different candidate library explicitly. For route actions, the library context restricts newly added tracks; existing source tracks and explicitly chosen destinations are distinct from these additions.
 
 Choose Summer for one room and Jazz for another independent player. Changing libraries does not automatically clear already queued music or force all controllers to reflect the change. Switch back to the full library when you want unrestricted selection.
 

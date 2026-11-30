@@ -54,3 +54,14 @@ The guide now has 14 articles, including a separate seasonal listening page. The
 - Visual review: compare the seasonal, rediscovery and portable icon artwork against the approved warm, flowing icon style. Verify the same motifs on mobile and desktop, the repeated Christmas motif, and unchanged semantic colors in sequence diagrams. The generated reference artwork has been translated into editable SVG shapes rather than embedded as a raster image.
 
 - Functional diagram style: inspect warm gradients, text contrast, legends, and explicit arrowheads in both desktop and narrow-screen variants. Verify track IDs, bar heights, arrow directions and optional/dashed relationships against the preceding versions. Preserve approved raster artwork unchanged.
+
+
+## Settings breadcrumb markup
+
+Use this inline HTML inside an existing paragraph, list item or admonition. Keep it on one source line so Markdown list nesting is unaffected. Add another separator and segment for each known hierarchy level. The first segment names the plugin or actual menu entry point. Explain the value to choose outside the breadcrumb. Do not make breadcrumbs clickable or invent missing UI headings.
+
+```html
+<span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Learned matrix and track selection</span></span>
+```
+
+Check wrapping at a narrow viewport and both color schemes; verify numbered lists remain intact. Breadcrumb text substitutes for settings-location screenshots, while genuine workflow screenshots can still be useful.

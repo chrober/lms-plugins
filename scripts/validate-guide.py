@@ -29,9 +29,14 @@ class References(HTMLParser):
         super().__init__()
         self.urls = []
         self.ids = set()
+        self.settings_paths = 0
+        self.settings_segments = 0
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
+        classes = values.get("class", "").split()
+        self.settings_paths += "settings-path" in classes
+        self.settings_segments += "settings-segment" in classes
         if values.get("id"):
             self.ids.add(values["id"])
         for attr in ("href", "src"):
@@ -82,6 +87,19 @@ for article in REQUIRED:
     page = SITE / ("index.html" if article == "index" else f"{article}/index.html")
     if not page.is_file():
         errors.append(f"Missing generated page: {page}")
+# Inline breadcrumbs must survive the Markdown build as searchable HTML.
+for article in REQUIRED:
+    source = GUIDE / (article + ".md")
+    page = SITE / ("index.html" if article == "index" else f"{article}/index.html")
+    if not source.is_file() or page.resolve() not in pages:
+        continue
+    body = source.read_text(encoding="utf-8")
+    refs = pages[page.resolve()]
+    for cls, actual in (("settings-path", refs.settings_paths), ("settings-segment", refs.settings_segments)):
+        expected = body.count(f'class="{cls}"')
+        if actual != expected:
+            errors.append(f"{article}: expected {expected} {cls} elements, rendered {actual}")
+
 for page, refs in pages.items():
     for url in refs.urls:
         parsed = urlsplit(url)

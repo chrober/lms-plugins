@@ -15,9 +15,9 @@ A collection of favorite tracks can move abruptly between quiet, atmospheric son
 
 ### Try it
 
-1. Open **Extras → Better Call Bliss**.
+1. Open <span class="settings-path"><span class="settings-segment">Extras</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Better Call Bliss</span></span>.
 2. Select a saved playlist.
-3. Under **Source-track order**, choose **Optimize source order**, with no additional tracks.
+3. Under <span class="settings-path"><span class="settings-segment">Better Call Bliss</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Source-track order</span></span>, choose **Optimize source order**, with no additional tracks.
 4. Run **Preview**. Review the proposed order before making any change.
 5. Save the result as a new playlist and listen to both versions.
 
@@ -35,7 +35,7 @@ Sometimes the order of your songs matters. Perhaps the first song sets the scene
 ### Try it
 
 1. In the editor, select your source playlist.
-2. Under **Source-track order**, choose **Preserve source order and fill gaps**.
+2. Under <span class="settings-path"><span class="settings-segment">Better Call Bliss</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Source-track order</span></span>, choose **Preserve source order and fill gaps**.
 3. Choose automatic transition improvements if you want bridges only where they are useful, or a fixed number of bridges per gap if you want the same number between every pair of original songs. A fixed number must be feasible for every gap.
 4. Preview the new sequence. Check which songs were added, then save a separate copy.
 
