@@ -11,9 +11,10 @@ hide:
 
 <p class="lead">Discover music you already own in new ways. Make your playlists flow, explore unexpected connections and enjoy music that suits the moment.</p>
 
-Bliss analyzes how your music actually sounds, rather than relying solely on artist names or genre tags. This helps Lyrion find songs that fit together, even across artists and genres. The extensions in this guide build on that foundation to make music selection more personal, drawing on your listening history, musical preferences and optional knowledge about related artists and tracks.
-
-Your music, its acoustic analysis and local listening history stay on your own server. The setup is lightweight, with modest CPU and memory requirements: the entire plugin collection runs smoothly on the author's Raspberry Pi 4. Once prepared, sound-based mixes and local guidance can work without an internet connection. You choose how much automation and additional guidance you want.
+- **Sound first** — Bliss analyzes the music itself, finding songs that fit together beyond artist names and genre tags.
+- **Personal to you** — use your listening history, musical preferences and optional artist and track relationships to guide your mixes.
+- **Lightweight by design** — modest CPU and memory requirements; the entire plugin collection runs smoothly on the author's Raspberry Pi 4.
+- **Local and under your control** — keep your music, analysis and listening history on your server. Once prepared, sound-based mixes and local guidance work offline, without a cloud recommendation service.
 
 [Explore what you can do](#what-would-you-like-to-do){ .md-button .md-button--primary }
 [Getting started](getting-started.md){ .md-button }
