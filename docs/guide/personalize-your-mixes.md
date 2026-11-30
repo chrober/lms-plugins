@@ -13,17 +13,17 @@ Musical similarity is partly subjective. Perhaps you care more about the atmosph
 
 **What you need:** Bliss Mixer with a completed analysis and Bliss Mixer Lab.
 
-1. Open the Lab settings and choose **Open Similarity Survey**.
+1. In <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Open Similarity Survey</span></span>, open the survey.
 2. Listen to the available examples and answer the comparisons according to your own sense of musical similarity.
-3. Complete survey answers and choose **Run Learning** to learn your personal musical preferences.
-4. Under **Experimental settings → Learned matrix and track selection**, review **Learned matrix influence** and use a supported Adaptive mixing strategy.
+3. Complete survey answers and choose <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Run Learning</span></span> to learn your personal musical preferences.
+4. Review <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Learned matrix and track selection</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Learned matrix influence</span></span> and use a supported Adaptive mixing strategy.
 5. Try **Bliss (Lab)** DSTM or the Lab's **Create bliss mix (Lab)** action. Listen and compare with standard Bliss mixing.
 
 The learned model influences how acoustic similarities are evaluated, rather than acting as a list of favorite songs. You can back up and restore your survey training data. If a training run fails, the previous learned matrix remains active.
 
 ## How much influence?
 
-Use **Learned matrix influence** to decide how strongly your personal preferences affect supported Adaptive mixes based on several starting songs.
+Use <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Learned matrix and track selection</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Learned matrix influence</span></span> to decide how strongly your personal preferences affect supported Adaptive mixes based on several starting songs.
 
 ??? info "How the learning settings work"
     For multiple seeds, 0% uses the normal variance-based calculation, while 100% uses the learned matrix only. A single seed uses the valid learned matrix directly when applicable. Without a valid learned matrix, the normal fallback applies.
@@ -32,7 +32,7 @@ Start with a moderate influence and listen to a few sessions before changing it 
 
 ## Use your preferences in playlists, too
 
-Better Call Bliss can also use the learned matrix from a compatible, enabled Bliss Mixer Lab installation. In a supported Adaptive playlist workflow, review the **Learned-matrix blend (%)** option and compare previews.
+Better Call Bliss can also use the learned matrix from a compatible, enabled Bliss Mixer Lab installation. In a supported Adaptive playlist workflow, review <span class="settings-path"><span class="settings-segment">Better Call Bliss</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Learned-matrix blend (%)</span></span> and compare previews.
 
 Better Call Bliss still works without the Lab or a trained matrix.
 

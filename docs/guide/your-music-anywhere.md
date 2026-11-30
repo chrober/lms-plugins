@@ -48,8 +48,8 @@ This is control over your setup, not a promise that all Lyrion components, appli
 If you enjoy Last.fm guidance, you can prepare some artist information before a trip.
 
 1. While online, configure the [Last.fm provider](explore-musical-connections.md) with its **API Key** source and a valid key.
-2. Choose the desired artist collection scope and settings. Click **Update offline Last.fm library** and monitor coverage and progress.
-3. Select **Offline preferred** and enable Last.fm Guidance in Bliss Mixer Lab and/or Better Call Bliss, wherever you plan to use it.
+2. Choose the desired artist collection scope and settings. Choose <span class="settings-path"><span class="settings-segment">Last.fm Guidance</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Update offline Last.fm library</span></span> and monitor coverage and progress.
+3. Select <span class="settings-path"><span class="settings-segment">Last.fm Guidance</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Offline preferred</span></span> and enable Last.fm Guidance in Bliss Mixer Lab and/or Better Call Bliss, wherever you plan to use it.
 4. Disconnect internet access and test the intended playback and mixing workflow before leaving.
 
 The initial acquisition sends requests to Last.fm. Previously stored artist relationships can be reused; missing or expired data may mean partial or neutral guidance. Track relationships use a separate short-lived cache. **Offline preferred is not strict offline-only** and may use the internet if available. To ensure no requests leave your setup, enforce network isolation or disable Last.fm guidance.

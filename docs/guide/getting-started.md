@@ -23,7 +23,7 @@ For the two guidance options, install the guidance plugin **and at least one of 
 ## Install the collection
 
 1. Install and enable Bliss Mixer and complete its library analysis.
-2. Open **Lyrion Settings → Plugins** and add the following URL as an additional plugin repository:
+2. Open <span class="settings-path"><span class="settings-segment">Lyrion Settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Plugins</span></span> and add the following URL as an additional plugin repository:
 
     ```text
     https://raw.githubusercontent.com/chrober/lms-plugins/main/repo.xml

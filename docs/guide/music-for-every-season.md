@@ -33,14 +33,14 @@ A browsing library in Material Skin and the library assigned to a player are two
 **What you need:** Bliss Mixer with completed analysis, Material Skin, Bliss Mixer Lab and at least one virtual library. Virtual Library Creator is recommended but not necessary if your libraries already exist.
 
 1. Create a library such as **Christmas** in **Extras → Virtual Library Creator**, with appropriate genre, tag or other selection criteria. Enable it and let Lyrion create the view.
-2. Open Bliss Mixer Lab settings and locate **Material and player libraries** under **Experimental settings**. If Material's own player-library setting is enabled, the Lab controls are disabled and show a link to the Material Skin settings. Follow that link, disable the conflicting setting and return to Lab settings.
-3. Set **Material player-library synchronization** to **Synchronize in both directions**. This makes the library picker update the player and lets Material follow the player's library when switching players.
+2. Open <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material and player libraries</span></span>. If Material's own player-library setting is enabled, the Lab controls are disabled and show a link to the Material Skin settings. Follow that link, disable the conflicting setting and return to Lab settings.
+3. Set <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material and player libraries</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material player-library synchronization</span></span> to **Synchronize in both directions**. This makes the library picker update the player and lets Material follow the player's library when switching players.
 4. Save the settings and reload each Material client.
 5. Select the desired player, then choose your virtual library using the Material library picker.
 6. Start a suitable song and select **Bliss (Lab)** as the DSTM provider. Subsequent new tracks are selected from the player's assigned library.
 
 !!! tip "Switch moods while listening"
-    If the genres of the songs already in your queue don't fit the newly selected library, Lab may initially find no suitable additions. Under **Experimental settings → Learned matrix and track selection**, **Relax seed genre restriction after a player library change** lets it retry once without that restriction. The new library and all other filters still apply; normal genre filtering resumes after a successful mix. Your existing queue is not cleared.
+    If the genres of the songs already in your queue don't fit the newly selected library, Lab may initially find no suitable additions. <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Learned matrix and track selection</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Relax seed genre restriction after a player library change</span></span> lets it retry once without that restriction. The new library and all other filters still apply; normal genre filtering resumes after a successful mix. Your existing queue is not cleared.
 
 If you prefer one-way synchronization, the same selector offers **Change the player's library when selecting a library in Material** or **Make Material follow the selected player's library**. Choose **Off** to disable Lab synchronization.
 
@@ -48,7 +48,7 @@ If you prefer one-way synchronization, the same selector offers **Change the pla
 
 Bliss Mixer has a Christmas exclusion that you may want to keep active for everyday listening, while allowing festive music in a dedicated library.
 
-In Bliss Mixer Lab settings, under **Allow Christmas tracks in selected virtual libraries**, check the Christmas library if the normal exclusion would otherwise block those tracks.
+Under <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Allow Christmas tracks in selected virtual libraries</span></span>, check the Christmas library if the normal exclusion would otherwise block those tracks.
 
 <figure class="guide-figure" markdown="1">
 ![Normal library: the Christmas exclusion remains in force. Selected Christmas library: the exception permits eligible Christmas tracks in Lab DSTM.](assets/images/christmas-exception.svg)
@@ -65,9 +65,9 @@ Choose Summer for one room and Jazz for another independent player. Changing lib
 
 ### Let your music follow you
 
-Moving from the living room to the kitchen? Material already lets you copy, move or swap player queues. With Lab's optional **Carry player libraries with queues copied, moved or swapped in Material** setting, the library can follow the queue too. The destination adopts the source library when copying or moving; when swapping, both libraries follow their queues. The source player's library stays unchanged after a move.
+Moving from the living room to the kitchen? Material already lets you copy, move or swap player queues. With Lab's optional queue-transfer setting, the library can follow the queue too. The destination adopts the source library when copying or moving; when swapping, both libraries follow their queues. The source player's library stays unchanged after a move.
 
-Enable the option under **Experimental settings → Material and player libraries**, keep Material's own player-library setting disabled, save and reload your Material clients. Your Christmas session can then continue in another room with the same library for subsequent selections. Queue transfers have been tested against independent players through the integration; verification in the Material UI and with synchronized players is still outstanding.
+Enable <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material and player libraries</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Carry player libraries with queues copied, moved or swapped in Material</span></span>, keep Material's own player-library setting disabled, save and reload your Material clients. Your Christmas session can then continue in another room with the same library for subsequent selections. Queue transfers have been tested against independent players through the integration; verification in the Material UI and with synchronized players is still outstanding.
 
 !!! note "The library is a boundary, not a guarantee"
     Bliss acoustic suitability, repeat constraints and other configured filters still apply. If the mix runs out of eligible songs, reconsider the size or rules of the virtual library.

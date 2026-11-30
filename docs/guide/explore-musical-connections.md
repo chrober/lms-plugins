@@ -27,8 +27,8 @@ With API Key mode, you can enter your own key or reuse a saved custom LastMix AP
 ### Try it
 
 1. Install Last.fm Guidance through the [plugin feed](getting-started.md#install-the-collection).
-2. In its settings, choose and configure **LastMix** or **API Key**.
-3. In **Bliss Mixer Lab** or **Better Call Bliss** settings, explicitly enable Last.fm Guidance and review any supported overrides.
+2. Open <span class="settings-path"><span class="settings-segment">Last.fm Guidance</span></span> and choose and configure **LastMix** or **API Key**.
+3. In <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span></span> or <span class="settings-path"><span class="settings-segment">Better Call Bliss</span></span>, explicitly enable Last.fm Guidance and review any supported overrides.
 4. Start a Bliss (Lab) DSTM session, or preview a Better Call Bliss playlist optimization with additions.
 5. Compare the results with the provider disabled.
 
@@ -47,7 +47,7 @@ You can also favor related artists whose music you haven't heard in a while usin
 
 ## Bring some artist knowledge with you
 
-With the **API Key** source, you can use **Update offline Last.fm library** while connected and retain artist relationships locally. **Offline preferred** can reuse available stored artist data. Track similarities use a separate short-lived cache; they are not part of the durable artist store.
+With the **API Key** source, you can use <span class="settings-path"><span class="settings-segment">Last.fm Guidance</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Update offline Last.fm library</span></span> while connected and retain artist relationships locally. <span class="settings-path"><span class="settings-segment">Last.fm Guidance</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Offline preferred</span></span> can reuse available stored artist data. Track similarities use a separate short-lived cache; they are not part of the durable artist store.
 
 Offline preferred is not a strict offline-only setting. Initial acquisition and later missing-data lookups may use the internet when connectivity is available. If Last.fm is unavailable, the host can continue with partial or neutral guidance. See [prepare your music for travel](your-music-anywhere.md#optional-lastfm-knowledge-without-continuous-connectivity) for practical steps and limitations.
 

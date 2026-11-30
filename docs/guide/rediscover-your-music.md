@@ -23,10 +23,10 @@ You can also prefer frequently or recently played tracks, or older library addit
 
 Perhaps it's not just individual songs you've overlooked, but entire albums or artists. You can give suitable tracks from neglected albums more opportunities to appear, revisit artists you haven't listened to in years, or favor familiar songs by rarely heard artists.
 
-Play-count and last-played preferences can be set independently for tracks, albums and artists. For example, try a negative **Album play-count influence** for less-played albums, or a negative **Artist last-played influence** for artists you haven't heard in a while. Positive values favor the opposite; zero leaves that preference inactive. Date-added preferences remain track-based.
+Play-count and last-played preferences can be set independently for tracks, albums and artists. For example, try a negative value for <span class="settings-path"><span class="settings-segment">Library Signals</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Album play-count influence</span></span> for less-played albums, or a negative value for <span class="settings-path"><span class="settings-segment">Library Signals</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Artist last-played influence</span></span> for artists you haven't heard in a while. Positive values favor the opposite; zero leaves that preference inactive. Date-added preferences remain track-based.
 
 ??? info "How album and artist listening history is counted"
-    Play counts are sums of individual track plays, not counts of complete album sessions. Last played is the most recent known play of an associated track. Artist grouping follows **Artist identity for listening history**, with options for shared credited artists or primary artists and, when available, following Lab's artist identity. Exact Bliss-credit artist aggregation is unavailable in Lab's time-limited real-time selection; track and album guidance remain available. Missing history is not treated as a confirmed zero.
+    Play counts are sums of individual track plays, not counts of complete album sessions. Last played is the most recent known play of an associated track. Artist grouping follows <span class="settings-path"><span class="settings-segment">Library Signals</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Artist identity for listening history</span></span>, with options for shared credited artists or primary artists and, when available, following Lab's artist identity. Exact Bliss-credit artist aggregation is unavailable in Lab's time-limited real-time selection; track and album guidance remain available. Missing history is not treated as a confirmed zero.
 
 ## What you need
 
@@ -39,8 +39,8 @@ Library Signals reads native Lyrion listening data by default. If you use [Alter
 ## Try a rediscovery session
 
 1. [Install the plugins](getting-started.md#install-the-collection).
-2. Open the **Library Signals** settings and set **Track last-played influence** to a negative value to favor music you haven't heard in a long time.
-3. Open the **Bliss Mixer Lab** settings, enable Library Signals and review any host-specific overrides.
+2. Set <span class="settings-path"><span class="settings-segment">Library Signals</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Track last-played influence</span></span> to a negative value to favor music you haven't heard in a long time.
+3. Open <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span></span>, enable Library Signals and review any host-specific overrides.
 4. Select **Bliss (Lab)** as the Don't Stop the Music provider and start with a song you feel like hearing.
 5. Let the session continue, then compare it with a session without the provider enabled.
 

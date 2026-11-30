@@ -26,7 +26,7 @@ No. It runs alongside it and adds separate Lab actions and the Bliss (Lab) DSTM 
 
 ### Why can't I find the plugins in Lyrion?
 
-Check that the additional repository URL is entered in **Settings → Plugins**, apply the change and restart if requested. Confirm that your server platform and Lyrion version meet the plugin's requirements. See [installation](getting-started.md#install-the-collection).
+Check that the additional repository URL is entered in <span class="settings-path"><span class="settings-segment">Lyrion Settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Plugins</span></span>, apply the change and restart if requested. Confirm that your server platform and Lyrion version meet the plugin's requirements. See [installation](getting-started.md#install-the-collection).
 
 ### Why are my local songs not available for a Bliss mix?
 
@@ -50,11 +50,11 @@ A small candidate library, missing analysis, unavailable files, tight repeat win
 
 ### Why do I still hear songs outside my selected virtual library?
 
-Changing the player's library restricts new candidates in supported workflows, not existing queue entries. Check the actual player library, the **Material player-library synchronization** mode, and any explicit Better Call Bliss candidate-library selection. See [the seasonal listening scenario](music-for-every-season.md).
+Changing the player's library restricts new candidates in supported workflows, not existing queue entries. Check the actual player library, the <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material and player libraries</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material player-library synchronization</span></span> mode, and any explicit Better Call Bliss candidate-library selection. See [the seasonal listening scenario](music-for-every-season.md).
 
 If the Lab synchronization or queue-transfer controls are disabled, follow the link shown in Lab settings and disable Material's conflicting player-library setting. Return to Lab settings, choose the desired mode, save and reload your Material clients.
 
-If Lab finds no new tracks after switching to a very different library, check **Relax seed genre restriction after a player library change**. It allows one retry without the genre restriction derived from the existing songs, while preserving the selected library and other filters.
+If Lab finds no new tracks after switching to a very different library, check <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Learned matrix and track selection</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Relax seed genre restriction after a player library change</span></span>. It allows one retry without the genre restriction derived from the existing songs, while preserving the selected library and other filters.
 
 ### Can I use the plugins without the internet?
 
