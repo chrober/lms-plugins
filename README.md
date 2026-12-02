@@ -15,15 +15,16 @@ Extend CDrummond's [**Bliss Mixer**](https://github.com/CDrummond/lms-blissmixer
 | **[Better Call Bliss](https://github.com/chrober/lms-better-call-bliss)** | Improve saved playlists and player queues, add bridging tracks, extend playlists, or build musical routes to selected tracks or albums. Editor jobs offer a read-only preview; Bliss me there shortcuts apply successful routes automatically after queue validation. | Playlist and queue optimizer |
 | **[Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab)** | Explore experimental Bliss features: learn from your preferences, try a separate **Bliss (Lab)** Don't Stop the Music mode, and fine-tune artist repeat behavior. | Experimental Bliss companion |
 | **[Bliss Guidance: Library Signals](https://github.com/chrober/lms-guidance-library-signals)** | Adds listening-history and library-age guidance to Better Call Bliss and Bliss Mixer Lab, so they can favor rarely played songs, tracks not heard for a long time, or recent additions. | Optional guidance provider |
-| **[Bliss Guidance: Last.fm](https://github.com/chrober/lms-guidance-lastfm)** | Adds Last.fm similar-track and similar-artist guidance to Better Call Bliss and Bliss Mixer Lab. Artist relationships can also be stored locally for offline-friendly use. | Optional guidance provider |
+| **[Bliss Guidance: Last.fm](https://github.com/chrober/lms-guidance-lastfm)** | Adds Last.fm similar-track and similar-artist guidance. Online lookups require a Last.fm API key whose owner has Pro; stored artist relationships may be usable offline. | Optional guidance provider |
+| **[Bliss Guidance: ListenBrainz](https://github.com/chrober/lms-guidance-listenbrainz)** | Adds free ListenBrainz similar-artist and similar-recording guidance without an account or API key. Requires MusicBrainz IDs; artist relationships can be stored for offline-friendly use. | Optional guidance provider |
 
 ## Which plugins do I need?
 
-The four plugins are **not** an all-or-nothing bundle.
+These plugins are **not** an all-or-nothing bundle.
 
 - **I want to improve a saved playlist or queue:** Start with **Better Call Bliss**.
 - **I want to experiment with Don't Stop the Music (DSTM) and personalized mixing:** Try **Bliss Mixer Lab**. DSTM automatically chooses more music when your current queue needs continuing.
-- **I want listening history or Last.fm to influence my mixes or playlists:** Install **Library Signals** and/or **Last.fm** as optional guidance providers for **Better Call Bliss** and **Bliss Mixer Lab**. They do not offer standalone music-selection features: they contribute additional guidance only when enabled in either of these host plugins.
+- **I want additional information to influence my mixes or playlists:** Install **Library Signals**, **Last.fm** and/or **ListenBrainz** as optional guidance providers for **Better Call Bliss** and **Bliss Mixer Lab**. These providers do not offer standalone music-selection features: they contribute guidance only when enabled in a supported host.
 
 For this Bliss-related collection, start with CDrummond's [**Bliss Mixer**](https://github.com/CDrummond/lms-blissmixer), enable it, and complete its library analysis. Better Call Bliss and Bliss Mixer Lab use that analyzed library; neither replaces the original plugin. The guidance providers are separate, optional installations, and must be enabled in a compatible host before they have any effect.
 
