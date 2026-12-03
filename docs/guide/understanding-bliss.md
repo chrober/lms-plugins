@@ -7,7 +7,7 @@ Think about two songs that sound as though they belong together. They might shar
 ## One foundation, different ways to listen
 
 <figure class="guide-figure" markdown="1">
-![Bliss Mixer supplies acoustic analysis to Better Call Bliss and Bliss Mixer Lab; optional guidance contributes to both hosts](assets/images/bliss-ecosystem.svg)
+![Bliss Mixer supplies acoustic analysis to Better Call Bliss and Bliss Mixer Lab; optional Library Signals, ListenBrainz and Last.fm guidance contribute to either host](assets/images/bliss-ecosystem.svg)
 <figcaption>The two main plugins work independently. Guidance plugins add information to a compatible playlist or mixing plugin, not another playback engine.</figcaption>
 </figure>
 
@@ -17,7 +17,8 @@ Think about two songs that sound as though they belong together. They might shar
 | [Better Call Bliss](https://github.com/chrober/lms-better-call-bliss) | Improves saved playlists and queues, inserts or adds suitable tracks, and creates musical routes. |
 | [Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab) | Offers experimental mixing, personal preference learning and the separate Bliss (Lab) Don't Stop the Music option. |
 | [Library Signals](https://github.com/chrober/lms-guidance-library-signals) | Gives a compatible playlist or mixing plugin additional knowledge from track, album and artist listening history, plus when tracks were added to your library. |
-| [Last.fm Guidance](https://github.com/chrober/lms-guidance-lastfm) | Adds Last.fm similar-artist and similar-track knowledge to supported selection workflows. |
+| [ListenBrainz Guidance](https://github.com/chrober/lms-guidance-listenbrainz) | Adds similar-artist and similar-recording knowledge using MusicBrainz IDs; no account or API key required. |
+| [Last.fm Guidance](https://github.com/chrober/lms-guidance-lastfm) | Adds similar-artist and similar-track knowledge; online similarity lookups require a Pro-backed API key. |
 
 Don't Stop the Music (DSTM) is Lyrion's way of choosing more tracks when your current queue needs continuing. The Lab adds its own provider without replacing the original Bliss provider. You can try it and return to your usual choice.
 
@@ -39,8 +40,8 @@ The guidance plugins contribute preferences, not guaranteed selections. They do 
 
 ## Do I need the whole collection?
 
-No. Choose Better Call Bliss for playlist and queue work, or Bliss Mixer Lab for automatic and experimental mixing. Add either guidance provider if you want its information to influence music selection. The two main plugins can work without one another or a learned preference matrix.
+No. Choose Better Call Bliss for playlist and queue work, or Bliss Mixer Lab for automatic and experimental mixing. Add any of the optional guidance providers if you want its information to influence music selection. The two main plugins can work without one another or a learned preference matrix.
 
-The acoustic analysis stays on your server. Library Signals uses local listening data. Last.fm information is optional and may involve online queries; the API Key source can also retain artist relationships locally. Offline preferred is not a strict offline-only guarantee.
+The acoustic analysis stays on your server. Library Signals uses local listening data. ListenBrainz and Last.fm provide optional external relationships and can retain artist information locally (Last.fm in API Key mode). ListenBrainz requires MusicBrainz IDs but no subscription; Last.fm online similarity lookups require Pro. Offline preferred is not a strict offline-only guarantee.
 
 [Build your Lyrion setup →](getting-started.md) · [Try a playlist →](make-your-playlists-flow.md) · [Keep the music playing →](keep-the-music-playing.md) · [Explore musical connections →](explore-musical-connections.md)

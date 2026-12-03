@@ -20,8 +20,8 @@ Performance depends on library size, analysis, storage and workload; the Raspber
 ## Keep the music knowledge with you
 
 <figure class="guide-figure" markdown="1">
-![Local music, Bliss acoustic analysis, Lyrion listening history and optional learned preferences feed local selection; optional Last.fm information is acquired separately from the internet.](assets/images/local-knowledge.svg)
-<figcaption>The local path does not require an external recommendation service. Last.fm acquisition is a separate optional online activity.</figcaption>
+![Local music, Bliss acoustic analysis, Lyrion listening history and optional learned preferences feed local selection; optional external artist relationships are acquired separately from the internet.](assets/images/local-knowledge.svg)
+<figcaption>The local path does not require an external recommendation service. ListenBrainz and Last.fm acquisition is a separate optional online activity.</figcaption>
 </figure>
 
 Once your system is prepared, the following can remain available locally:
@@ -31,7 +31,7 @@ Once your system is prepared, the following can remain available locally:
 | Music files and completed Bliss analysis | Sound-based mixes, playlist reordering, additions and routes |
 | Track, album and artist listening history, plus library age | Library Signals-guided rediscovery using local data |
 | Optional learned preferences | Personal Adaptive similarity where supported |
-| Previously acquired Last.fm artist relationships | Optional partial artist guidance, subject to availability and policy |
+| Previously acquired ListenBrainz or Last.fm artist relationships | Optional partial artist guidance, subject to availability and policy |
 
 Before leaving home, install the plugins, complete Bliss analysis and check that your music is truly accessible without the internet. A NAS at home will not be reachable from your holiday setup merely because the files are in your library. Copy the music you need to storage available at the destination and prepare the analysis for that accessible library.
 
@@ -43,18 +43,23 @@ For a firm no-internet setup, block internet access at the network level while a
 
 This is control over your setup, not a promise that all Lyrion components, applications or receiving devices are automatically private or work offline.
 
-## Optional Last.fm knowledge without continuous connectivity
+## Optional musical knowledge without continuous connectivity { #optional-lastfm-knowledge-without-continuous-connectivity }
 
-If you enjoy Last.fm guidance, you can prepare some artist information before a trip.
+Prepare artist relationships before a trip if you enjoy external musical guidance. ListenBrainz is free and uses MusicBrainz IDs; Last.fm requires a Pro-backed API key for online similarity lookups.
 
-1. While online, configure the [Last.fm provider](explore-musical-connections.md) with its **API Key** source and a valid key.
-2. Choose the desired artist collection scope and settings. Choose <span class="settings-path"><span class="settings-segment">Last.fm Guidance</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Update offline Last.fm library</span></span> and monitor coverage and progress.
-3. Select <span class="settings-path"><span class="settings-segment">Last.fm Guidance</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Offline preferred</span></span> and enable Last.fm Guidance in Bliss Mixer Lab and/or Better Call Bliss, wherever you plan to use it.
+1. While online, configure [ListenBrainz or Last.fm Guidance](explore-musical-connections.md). For ListenBrainz, ensure relevant artist MBIDs are available; for Last.fm, use the **API Key** source with a Pro-backed key.
+2. Choose the desired artist collection scope and storage settings. Start the update for your provider and monitor coverage and progress:
+
+    <span class="settings-path"><span class="settings-segment">ListenBrainz Guidance</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Update offline ListenBrainz library</span></span>
+
+    <span class="settings-path"><span class="settings-segment">Last.fm Guidance</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Update offline Last.fm library</span></span>
+
+3. Select **Offline preferred** in the provider settings and enable the provider in Bliss Mixer Lab and/or Better Call Bliss, wherever you plan to use it.
 4. Disconnect internet access and test the intended playback and mixing workflow before leaving.
 
-The initial acquisition sends requests to Last.fm. Previously stored artist relationships can be reused; missing or expired data may mean partial or neutral guidance. Track relationships use a separate short-lived cache. **Offline preferred is not strict offline-only** and may use the internet if available. To ensure no requests leave your setup, enforce network isolation or disable Last.fm guidance.
+The initial acquisition sends requests to the chosen service. Previously stored artist relationships can be reused; missing or stale data may mean partial or neutral guidance. Recording and track relationships use separate short-lived caches. **Offline preferred is not strict offline-only** and may use the internet if available. To ensure no requests leave your setup, enforce network isolation or disable external guidance.
 
-The API Key source's retained data is subject to Last.fm's API terms and the provider's storage limits. The LastMix source does not maintain this local artist store. See [Last.fm Guidance](https://github.com/chrober/lms-guidance-lastfm#optional-keep-artist-similarities-for-offline-listening) for preparation and maintenance details.
+The providers maintain separate artist stores. Last.fm's LastMix source does not maintain its local artist store. See [ListenBrainz](https://github.com/chrober/lms-guidance-listenbrainz#optional-keep-artist-similarities-for-offline-listening) and [Last.fm](https://github.com/chrober/lms-guidance-lastfm#optional-keep-artist-similarities-for-offline-listening) for preparation, storage limits and maintenance.
 
 ## Before you leave
 
@@ -62,7 +67,7 @@ The API Key source's retained data is subject to Last.fm's API terms and the pro
     - Check your music files, Bliss analysis and plugin installations while the internet is disconnected.
     - Check the local network, power supply and your preferred controller and player.
     - Try a playlist preview and Bliss (Lab) DSTM with the library you will take.
-    - If you want personal or Last.fm guidance, prepare it before departure.
+    - If you want personal or external relationship guidance, prepare it before departure.
     - Back up important settings, training data and music.
 
 A compatible Android tablet or Fire TV with [Lyrion Display](https://github.com/chrober/lyrion-display) can show what's playing on your local system using Material Skin. It is an optional read-only companion, not a player or mixing requirement.

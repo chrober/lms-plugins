@@ -3,7 +3,7 @@
 ## The collection at a glance
 
 <figure class="guide-figure" markdown="1">
-![Bliss Mixer supplies both main extensions; Library Signals and Last.fm Guidance are optional providers for either.](assets/images/bliss-ecosystem.svg)
+![Bliss Mixer supplies both main extensions; Library Signals, ListenBrainz and Last.fm Guidance are optional providers for either.](assets/images/bliss-ecosystem.svg)
 <figcaption>Install what you need. The original Bliss Mixer remains available; guidance is optional and must be enabled in the playlist or mixing plugin.</figcaption>
 </figure>
 
@@ -12,13 +12,18 @@
 | [Better Call Bliss](https://github.com/chrober/lms-better-call-bliss) | [Playlists](make-your-playlists-flow.md), [extension](extend-your-playlists.md), [queues](improve-your-player-queue.md), [musical routes](take-a-musical-journey.md) |
 | [Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab) | [Continuous listening](keep-the-music-playing.md), [seasonal libraries](music-for-every-season.md), [personal preferences](personalize-your-mixes.md) |
 | [Bliss Guidance: Library Signals](https://github.com/chrober/lms-guidance-library-signals) | [Rediscover your music](rediscover-your-music.md) |
+| [Bliss Guidance: ListenBrainz](https://github.com/chrober/lms-guidance-listenbrainz) | [Explore musical connections](explore-musical-connections.md), [offline preparation](your-music-anywhere.md) |
 | [Bliss Guidance: Last.fm](https://github.com/chrober/lms-guidance-lastfm) | [Explore musical connections](explore-musical-connections.md), [offline preparation](your-music-anywhere.md) |
 
 ## Frequently asked questions
 
-### Do I need all four plugins?
+### Do I need all five plugins?
 
-No. Start with Bliss Mixer and its completed analysis. Choose Better Call Bliss for playlist and queue work, or Bliss Mixer Lab for automatic and experimental mixing. Add Library Signals or Last.fm Guidance only if you want those extra preferences.
+No. Start with Bliss Mixer and its completed analysis. Choose Better Call Bliss for playlist and queue work, or Bliss Mixer Lab for automatic and experimental mixing. Add Library Signals, ListenBrainz or Last.fm Guidance only if you want those extra preferences.
+
+### Do I need to pay for musical relationship guidance?
+
+No. ListenBrainz provides free similarity lookups without an account or API key, provided the relevant MusicBrainz IDs are available. Last.fm online similarity lookups require an active Pro subscription for the API key owner, even through LastMix. Existing stored Last.fm artist relationships may still be usable offline. The two providers use different relationship data; see [Explore musical connections](explore-musical-connections.md).
 
 ### Will the Lab replace my original Bliss Mixer?
 
@@ -58,7 +63,7 @@ If Lab finds no new tracks after switching to a very different library, check <s
 
 ### Can I use the plugins without the internet?
 
-Local music, analysis, listening history and supported learned preferences can be used without internet access after preparation. Optional Last.fm acquisition needs connectivity; previously stored artist relationships can be reused where available. See [Your music, anywhere](your-music-anywhere.md).
+Local music, analysis, listening history and supported learned preferences can be used without internet access after preparation. Optional ListenBrainz and Last.fm acquisition needs connectivity; previously stored artist relationships can be reused where available. See [Your music, anywhere](your-music-anywhere.md).
 
 ### Which Lyrion versions are supported?
 

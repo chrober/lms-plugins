@@ -41,6 +41,6 @@ Better Call Bliss still works without the Lab or a trained matrix.
 
 ## Combine sound and other preferences
 
-Learned similarity answers a different question from [Library Signals](rediscover-your-music.md), which can favor songs you have rarely played or recently added. [Last.fm Guidance](explore-musical-connections.md) adds musical relationships. You can combine supported options, but start with one change at a time to hear what each contributes.
+Learned similarity answers a different question from [Library Signals](rediscover-your-music.md), which can favor songs you have rarely played or recently added. [ListenBrainz and Last.fm Guidance](explore-musical-connections.md) add musical relationships. You can combine supported options, but start with one change at a time to hear what each contributes.
 
 The Lab is experimental; training does not guarantee that every future mix matches your taste. See the [Lab documentation](https://github.com/chrober/lms-blissmixer-lab) and [Better Call Bliss's options](https://github.com/chrober/lms-better-call-bliss/blob/main/ALGORITHMS.md) for precise compatibility and behavior.

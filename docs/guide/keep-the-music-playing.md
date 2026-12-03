@@ -47,6 +47,6 @@ The Lab also offers **Similar tracks (Lab)** and **Create bliss mix (Lab)** acti
 
 ## Make the mix your own
 
-Try [personal preference learning](personalize-your-mixes.md), [listening-history guidance](rediscover-your-music.md) or [Last.fm relationships](explore-musical-connections.md).
+Try [personal preference learning](personalize-your-mixes.md), [listening-history guidance](rediscover-your-music.md) or [ListenBrainz or Last.fm relationships](explore-musical-connections.md).
 
 See [Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab) for detailed settings and limitations.

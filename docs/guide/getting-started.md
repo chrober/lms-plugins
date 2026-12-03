@@ -10,10 +10,11 @@ You don't need a complicated system or every available plugin. Start with a work
 | Enjoy continuous mixes | Bliss Mixer Lab |
 | Teach Bliss my musical preferences | Bliss Mixer Lab; optionally Better Call Bliss for supported playlist workflows |
 | Rediscover overlooked tracks | Library Signals + **Bliss Mixer Lab** (automatic mixes) or **Better Call Bliss** (playlists and queues) |
-| Consider musical relationships from Last.fm | Last.fm Guidance + **Bliss Mixer Lab** (automatic mixes) or **Better Call Bliss** (playlists and queues) |
+| Consider musical relationships without a subscription | ListenBrainz Guidance + **Bliss Mixer Lab** or **Better Call Bliss** (MusicBrainz IDs required) |
+| Use Last.fm musical relationships | Last.fm Guidance + **Bliss Mixer Lab** or **Better Call Bliss** (Pro-backed API key for online lookups) |
 | Switch a player to a seasonal or mood-specific library | Bliss Mixer Lab + Material Skin; Virtual Library Creator recommended — [see the seasonal listening guide](music-for-every-season.md) |
 
-For the two guidance options, install the guidance plugin **and at least one of the two named mixing or playlist plugins**. You can use both if you want guidance in both workflows. Enable the provider separately in each plugin's settings. See [Understanding Bliss](understanding-bliss.md) for the roles of the four plugins.
+For the guidance options, install the guidance plugin **and at least one of the two named mixing or playlist plugins**. You can use both if you want guidance in both workflows. Enable the provider separately in each plugin's settings. See [Understanding Bliss](understanding-bliss.md) for the roles of the plugins.
 
 ## Required foundation
 
@@ -30,7 +31,7 @@ For the two guidance options, install the guidance plugin **and at least one of 
     ```
 
 3. Apply the change, install the plugins you want and restart Lyrion if requested.
-4. Follow the individual setup instructions: [Better Call Bliss](https://github.com/chrober/lms-better-call-bliss#installation), [Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab#installation), [Library Signals](https://github.com/chrober/lms-guidance-library-signals#installation), or [Last.fm Guidance](https://github.com/chrober/lms-guidance-lastfm#installation).
+4. Follow the individual setup instructions: [Better Call Bliss](https://github.com/chrober/lms-better-call-bliss#installation), [Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab#installation), [Library Signals](https://github.com/chrober/lms-guidance-library-signals#installation), [ListenBrainz Guidance](https://github.com/chrober/lms-guidance-listenbrainz#installation), or [Last.fm Guidance](https://github.com/chrober/lms-guidance-lastfm#installation).
 5. If you install a guidance plugin, configure its defaults and **enable it in Better Call Bliss or Bliss Mixer Lab, wherever you want to use it**. Installing a provider alone does not affect a mix.
 
 !!! tip "Try one change at a time"
@@ -84,7 +85,7 @@ The bridges are not required for native Lyrion players. Device discovery, suppor
 | --- | --- |
 | [Virtual Library Creator](https://github.com/AF-1/lms-virtuallibrarycreator) by AF-1 | Create and manage themed collections, such as Christmas, Summer or Sunday Jazz, in a browser. Particularly useful for creating Lyrion's existing virtual-library views before using Lab's convenient player-library switching. |
 | [Alternative Play Count](https://github.com/AF-1/lms-alternativeplaycount) by AF-1 | Alternative source of play counts and last-played information for Library Signals. Native Lyrion listening history is sufficient without it. |
-| [LastMix](https://github.com/michaelherger/LastMix) by Michael Herger | Creates Last.fm-based mixes independently and can supply Last.fm relationships to Last.fm Guidance. The guidance plugin also supports direct API Key access; stored offline artist information requires that source. |
+| [LastMix](https://github.com/michaelherger/LastMix) by Michael Herger | Creates Last.fm-based mixes independently and can supply Last.fm relationships to Last.fm Guidance. The guidance plugin also supports direct API Key access; stored offline artist information requires that source. Both sources require a Pro-backed API key for online similarity lookups. |
 
 ## Recommended controllers and optional display
 
@@ -100,7 +101,7 @@ These apps require a reachable Lyrion server with Material Skin. You can also us
 
 The extensions have been tested by the author on a Raspberry Pi 4 setup. piCorePlayer is one way to build such a compact Lyrion server. A compact server with locally accessible music and completed Bliss analysis is a useful starting point for travel or privacy-conscious home listening; performance depends on your library and hardware.
 
-Local music selection and Library Signals can work without an internet connection. If you want Last.fm guidance while travelling, the API Key source lets you prepare a collection of artist relationships while online. Previously stored artist information can help later; track relationships use a separate short-lived cache. Offline preferred is not strict offline-only. For a firm no-internet setup, isolate the server at the network level, keep music and required assets local, and retain network connectivity between your server and controllers. Other services, metadata providers or devices may still have online features.
+Local music selection and Library Signals can work without an internet connection. If you want external musical relationships while travelling, prepare an artist library with ListenBrainz or Last.fm (API Key mode, Pro-backed key for online lookups). Previously stored artist information can help later; recording or track relationships use separate short-lived caches. Offline preferred is not strict offline-only. For a firm no-internet setup, isolate the server at the network level, keep music and required assets local, and retain network connectivity between your server and controllers. Other services, metadata providers or devices may still have online features.
 
 ## Try your first scenario
 
