@@ -1,6 +1,6 @@
 # User guide development
 
-All thirteen planned articles of the [editorial concept](WIKI_CONCEPT.md) now have a first complete content draft, navigation and conceptual graphics. They are reviewable, but not approved for publication until the live UI and visual review is complete.
+All thirteen planned articles of the [editorial concept](WIKI_CONCEPT.md) now have a first complete content draft, navigation and conceptual graphics. They are reviewable through a public Pages preview, but not approved for final publication until the live UI and visual review is complete.
 
 ## Preview locally
 
@@ -38,12 +38,18 @@ Open http://localhost:8000/. Serve the files rather than opening the HTML direct
 - The reviewed upstream READMEs did not provide these specific UI captures. They are outstanding, not simulated. The conceptual SVGs are included now; add genuine screenshots before approving the relevant practical sections for publication.
 - Review the Home page links and all eight added scenario/reference pages, including seasonal player libraries, offline/private use, musical routes and preference learning.
 
+## Public browser preview
+
+The temporary **Publish user guide preview** workflow publishes validated builds of `docs/user-guide` to https://chrober.github.io/lms-plugins/ without merging the branch. Enable Pages with **GitHub Actions** as the source in this repository only. If the `github-pages` environment restricts deployment branches, explicitly allow `docs/user-guide` (retain any existing main rule). Re-run the failed preview workflow after enabling Pages, if necessary. Subsequent documentation pushes trigger the preview automatically. Generated preview HTML includes a noindex directive; it is still publicly accessible, not password protected.
+
+Before final publication, remove `.github/workflows/preview-docs.yml` from the documentation branch and stop preview deployments. The existing main-only manual publishing workflow remains unchanged and replaces the preview at the same project URL after approval. Remove the preview branch's environment permission when it is no longer needed.
+
 ## Publish after review
 
 1. Merge an approved documentation PR into main.
 2. In this repository only, choose **Settings → Pages → Build and deployment → Source → GitHub Actions**.
 3. On the default branch, manually dispatch **Publish user guide** with confirmation enabled.
-4. Check the deployment URL, navigation, search and asset paths at the project URL. The first deployment is manual; subsequent automatic publishing can be considered separately.
+4. Check the deployment URL, navigation, search and asset paths at the project URL. The first approved release deployment is manual; subsequent automatic publishing can be considered separately.
 
 The existing plugin feed, validation workflow and other Pages projects are independent. Do not enable a custom domain or alter another site's configuration for this guide.
 

@@ -1,0 +1,67 @@
+name: Publish user guide preview
+
+# Temporary public preview, explicitly restricted to the documentation branch.
+# Remove this workflow before merging the reviewed guide into main.
+on:
+  push:
+    branches:
+      - docs/user-guide
+    paths:
+      - 'docs/**'
+      - 'mkdocs.yml'
+      - 'requirements-docs.txt'
+      - 'scripts/validate-guide.py'
+      - '.github/workflows/preview-docs.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: user-guide-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'chrober/lms-plugins' && github.ref == 'refs/heads/docs/user-guide'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-docs.txt
+      - run: python -m pip install -r requirements-docs.txt
+      - run: python -m mkdocs build --strict
+      - run: python scripts/validate-guide.py
+      - name: Mark generated pages as a public review preview
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          for page in Path("site").rglob("*.html"):
+              html = page.read_text(encoding="utf-8")
+              html = html.replace("</head>", '<meta name="robots" content="noindex">\n</head>', 1)
+              page.write_text(html, encoding="utf-8")
+          PY
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site/
+  deploy:
+    needs: build
+    if: github.repository == 'chrober/lms-plugins' && github.ref == 'refs/heads/docs/user-guide'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy public review preview
+        id: deployment
+        uses: actions/deploy-pages@v4
