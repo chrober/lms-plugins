@@ -16,7 +16,7 @@ Extend CDrummond's [**Bliss Mixer**](https://github.com/CDrummond/lms-blissmixer
 | **[Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab)** | Explore experimental Bliss features: learn from your preferences, try a separate **Bliss (Lab)** Don't Stop the Music mode, and fine-tune artist repeat behavior. | Experimental Bliss companion |
 | **[Bliss Guidance: Library Signals](https://github.com/chrober/lms-guidance-library-signals)** | Adds listening-history and library-age guidance to Better Call Bliss and Bliss Mixer Lab, so they can favor rarely played songs, tracks not heard for a long time, or recent additions. | Optional guidance provider |
 | **[Bliss Guidance: Last.fm](https://github.com/chrober/lms-guidance-lastfm)** | Adds Last.fm similar-track and similar-artist guidance. Online lookups require a Last.fm API key whose owner has Pro; stored artist relationships may be usable offline. | Optional guidance provider |
-| **[Bliss Guidance: ListenBrainz](https://github.com/chrober/lms-guidance-listenbrainz)** | Adds free ListenBrainz similar-artist and similar-recording guidance without an account or API key. Requires MusicBrainz IDs; artist relationships can be stored for offline-friendly use. | Optional guidance provider |
+| **[Bliss Guidance: ListenBrainz](https://github.com/chrober/lms-guidance-listenbrainz)** | Adds free ListenBrainz similar-artist and similar-track guidance without an account or API key. Requires MusicBrainz IDs; artist relationships can be stored for offline-friendly use. | Optional guidance provider |
 
 ## Which plugins do I need?
 
