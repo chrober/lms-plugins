@@ -17,7 +17,7 @@ Think about two songs that sound as though they belong together. They might shar
 | [Better Call Bliss](https://github.com/chrober/lms-better-call-bliss) | Improves saved playlists and queues, inserts or adds suitable tracks, and creates musical routes. |
 | [Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab) | Offers experimental mixing, personal preference learning and the separate Bliss (Lab) Don't Stop the Music option. |
 | [Library Signals](https://github.com/chrober/lms-guidance-library-signals) | Gives a compatible playlist or mixing plugin additional knowledge from track, album and artist listening history, plus when tracks were added to your library. |
-| [ListenBrainz Guidance](https://github.com/chrober/lms-guidance-listenbrainz) | Adds similar-artist and similar-recording knowledge using MusicBrainz IDs; no account or API key required. |
+| [ListenBrainz Guidance](https://github.com/chrober/lms-guidance-listenbrainz) | Adds similar-artist and similar-track knowledge using MusicBrainz IDs; no account or API key required. |
 | [Last.fm Guidance](https://github.com/chrober/lms-guidance-lastfm) | Adds similar-artist and similar-track knowledge; online similarity lookups require a Pro-backed API key. |
 
 Don't Stop the Music (DSTM) is Lyrion's way of choosing more tracks when your current queue needs continuing. The Lab adds its own provider without replacing the original Bliss provider. You can try it and return to your usual choice.

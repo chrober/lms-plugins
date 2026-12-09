@@ -20,7 +20,7 @@ Users should discover capabilities without already knowing which plugin provides
 | [Better Call Bliss](https://github.com/chrober/lms-better-call-bliss) | Playlist optimization, bridging, extension, queue manipulation and musical journeys |
 | [Bliss Mixer Lab](https://github.com/chrober/lms-blissmixer-lab) | Personalized mixing, DSTM, artist repeat policies, virtual libraries and alternative mixing actions |
 | [Library Signals](https://github.com/chrober/lms-guidance-library-signals) | Rediscovery, listening history, play counts and recent library additions |
-| [ListenBrainz Guidance](https://github.com/chrober/lms-guidance-listenbrainz) | Free artist and recording relationships using MusicBrainz IDs; offline artist preparation |
+| [ListenBrainz Guidance](https://github.com/chrober/lms-guidance-listenbrainz) | Free artist and track relationships using MusicBrainz IDs; offline artist preparation |
 | [Last.fm Guidance](https://github.com/chrober/lms-guidance-lastfm) | Related tracks and artists; online similarity lookups require a Pro-backed API key; offline artist preparation |
 
 The READMEs, particularly their “What can I do with it?” sections, provide a strong foundation. However, they are naturally organized around individual plugins. A user interested in rediscovering music in a large collection must already understand the relationship between Bliss Mixer Lab and Library Signals to locate the relevant information.
@@ -138,7 +138,7 @@ flowchart TB
     BCB["Better Call Bliss<br/>Improves playlists and queues"]
     Lab["Bliss Mixer Lab<br/>Personal and customizable mixes"]
     History["Library Signals<br/>Listening history and library additions"]
-    LB["ListenBrainz Guidance<br/>Artist and recording relationships"]
+    LB["ListenBrainz Guidance<br/>Artist and track relationships"]
     LastFM["Last.fm Guidance<br/>Relationships between artists and tracks"]
     Bliss --> BCB
     Bliss --> Lab
@@ -760,4 +760,4 @@ Use the compact settings breadcrumb for concrete UI navigation and named configu
 
 ### Relationship guidance update — December 2026
 
-The collection now has five extensions: two hosts and three optional guidance providers. ListenBrainz Guidance 0.1.0 is in the plugin feed. Present it as a free, account-free alternative for artist and recording relationships, requiring the corresponding MusicBrainz IDs. Last.fm online similarity lookups require an active Pro subscription for the API key owner from December 1, 2026, including through LastMix; stored artist data may still be usable offline. The providers use different datasets and can coexist. Both maintain separate optional local artist stores (Last.fm only in API Key mode); recording/track results use temporary caches. Keep the existing scenario structure and treat the provider choice as part of Explore Musical Connections, setup, offline listening and the ecosystem reference. Do not promise identical results or strict offline-only operation. Use existing settings breadcrumbs and preserve the original Bliss-first eligibility contract.
+The collection now has five extensions: two hosts and three optional guidance providers. ListenBrainz Guidance 0.1.0 is in the plugin feed. Present it as a free, account-free alternative for artist and track relationships, requiring the corresponding MusicBrainz IDs. Last.fm online similarity lookups require an active Pro subscription for the API key owner from December 1, 2026, including through LastMix; stored artist data may still be usable offline. The providers use different datasets and can coexist. Both maintain separate optional local artist stores (Last.fm only in API Key mode); track results use temporary caches. Keep the existing scenario structure and treat the provider choice as part of Explore Musical Connections, setup, offline listening and the ecosystem reference. Do not promise identical results or strict offline-only operation. Use existing settings breadcrumbs and preserve the original Bliss-first eligibility contract.

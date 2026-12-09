@@ -57,7 +57,7 @@ Prepare artist relationships before a trip if you enjoy external musical guidanc
 3. Select **Offline preferred** in the provider settings and enable the provider in Bliss Mixer Lab and/or Better Call Bliss, wherever you plan to use it.
 4. Disconnect internet access and test the intended playback and mixing workflow before leaving.
 
-The initial acquisition sends requests to the chosen service. Previously stored artist relationships can be reused; missing or stale data may mean partial or neutral guidance. Recording and track relationships use separate short-lived caches. **Offline preferred is not strict offline-only** and may use the internet if available. To ensure no requests leave your setup, enforce network isolation or disable external guidance.
+The initial acquisition sends requests to the chosen service. Previously stored artist relationships can be reused; missing or stale data may mean partial or neutral guidance. Track relationships use separate short-lived caches. **Offline preferred is not strict offline-only** and may use the internet if available. To ensure no requests leave your setup, enforce network isolation or disable external guidance.
 
 The providers maintain separate artist stores. Last.fm's LastMix source does not maintain its local artist store. See [ListenBrainz](https://github.com/chrober/lms-guidance-listenbrainz#optional-keep-artist-similarities-for-offline-listening) and [Last.fm](https://github.com/chrober/lms-guidance-lastfm#optional-keep-artist-similarities-for-offline-listening) for preparation, storage limits and maintenance.
 

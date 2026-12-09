@@ -24,7 +24,7 @@
 <text x="272" y="364" font-size="17" font-weight="400" text-anchor="middle" fill="#635b4d">One eligible candidate, not a guarantee.</text>
 <rect x="552" y="303" width="216" height="88" rx="16" fill="url(#warm-gold)" stroke="#d4b68b" stroke-width="1.3"/>
 <text x="660" y="333" font-size="17" font-weight="650" text-anchor="middle" fill="#503b2d">ListenBrainz / Last.fm</text>
-<text x="660" y="358" font-size="15" font-weight="400" text-anchor="middle" fill="#635b4d">Artist / recording links</text>
+<text x="660" y="358" font-size="15" font-weight="400" text-anchor="middle" fill="#635b4d">Artist / track links</text>
 <g class="connector"><path d="M549 347 H523" fill="none" stroke="#8c7965" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="6 4" stroke-linejoin="round"/><path d="M524 342 L515 347 L524 352 Z" fill="#8c7965"/></g>
 <text x="400" y="418" font-size="16" font-weight="400" text-anchor="middle" fill="#716356">Solid: eligible music   ·   Dashed: optional guidance</text>
 </g></svg>
