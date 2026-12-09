@@ -1,6 +1,6 @@
 /* Local mobile illustration alternatives; no external dependencies. */
 (function () {
-  const variants = new Set(["listening-moods.svg", "rediscovery-signals.svg", "musical-connections.svg"]);
+  const variants = new Set(["listening-moods.svg", "rediscovery-signals.svg", "musical-connections.svg", "queue-guided-ranking.svg"]);
   function prepareFigures() {
     document.querySelectorAll("figure.guide-figure").forEach(function (figure) {
       if (figure.dataset.variantsReady) return;

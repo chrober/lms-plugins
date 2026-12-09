@@ -9,7 +9,7 @@ GUIDE = ROOT / "docs" / "guide"
 SITE = ROOT / "site"
 REQUIRED = {
     "index": [],
-    "understanding-bliss": ["bliss-ecosystem.svg", "bliss-first.svg", "listening-worlds.svg"],
+    "understanding-bliss": ["bliss-ecosystem.svg", "queue-guided-ranking.svg", "listening-worlds.svg"],
     "getting-started": ["setup-map.svg"],
     "make-your-playlists-flow": ["playlist-reorder.svg", "playlist-bridges.svg"],
     "rediscover-your-music": ["rediscovery-signals.svg", "bliss-first.svg"],
@@ -69,7 +69,7 @@ for article, images in REQUIRED.items():
         except ET.ParseError as exc:
             errors.append(f"Invalid SVG {path}: {exc}")
 
-for image in ("listening-moods-mobile.svg", "rediscovery-signals-mobile.svg", "musical-connections-mobile.svg"):
+for image in ("listening-moods-mobile.svg", "rediscovery-signals-mobile.svg", "musical-connections-mobile.svg", "queue-guided-ranking-mobile.svg"):
     path = GUIDE / "assets" / "images" / image
     try:
         root = ET.parse(path).getroot()

@@ -24,11 +24,11 @@ Don't Stop the Music (DSTM) is Lyrion's way of choosing more tracks when your cu
 
 ## Sound first, additional knowledge second
 
-Imagine that Bliss finds several songs which would fit your current music. Perhaps one is a forgotten favorite, one is a new arrival and one is an artist you play frequently. Acoustic similarity and repeat rules establish which songs fit. Optional guidance can then favor some of those songs — it never makes an unsuitable track suitable.
+Imagine that Bliss finds several songs which would fit your current music. Perhaps one is a forgotten favorite, one is a new arrival and one is an artist you play frequently. Within the library scope and hard constraints set by the host, Bliss finds and scores suitable candidate tracks. Optional guidance contributes additional signals, which the host can use to prioritize those candidates differently. When continuing a queue, the host selects and appends a suitable next track.
 
 <figure class="guide-figure" markdown="1">
-![Bliss selects musically eligible tracks, then optional guidance favors some of those candidates; an ineligible track remains outside the selection](assets/images/bliss-first.svg)
-<figcaption>Illustrative decision flow, not a score or guaranteed outcome. Repeat rules and other constraints still apply.</figcaption>
+![A play queue contains tracks A to D. Bliss proposes candidate tracks E, F, G and H; optional guidance can move G from third to first in the illustrative ranking, and the host appends G to the queue.](assets/images/queue-guided-ranking.svg)
+<figcaption>In this simplified example, guidance helps Track G move from third to first before the host appends it. This is illustrative, not a measured ranking or a guaranteed outcome. The host enforces library scope and hard constraints throughout.</figcaption>
 </figure>
 
 The guidance plugins contribute preferences, not guaranteed selections. They do not play songs on their own, add music from outside your collection or override repeat rules. Install and explicitly enable them in Better Call Bliss or Bliss Mixer Lab. For the Lab, additional guidance applies to its supported DSTM workflow; do not assume every Lab menu action uses it.
