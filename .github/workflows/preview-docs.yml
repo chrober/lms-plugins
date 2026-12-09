@@ -65,3 +65,8 @@ jobs:
       - name: Deploy public review preview
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Record preview URL and revision
+        env:
+          PREVIEW_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          printf '### Public review preview\n\n[Open preview](%s)\n\nSource revision: `%s`\n' "$PREVIEW_URL" "$GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
