@@ -82,7 +82,7 @@ Use a hybrid architecture with **usage scenarios as primary navigation** and ind
   - Bliss Guidance: Library Signals
   - Bliss Guidance: ListenBrainz
   - Bliss Guidance: Last.fm
-- **Help and frequently asked questions**
+- **Help and Q&A**
   - Common questions and troubleshooting
 - **Related projects** (a small sidebar section)
   - [Lyrion Display](https://github.com/chrober/lyrion-display) — a dedicated Now Playing display for your Lyrion music system
@@ -553,7 +553,7 @@ For the portable/private examples, distinguish internet-independent operation fr
 | Rediscover Your Music | Alternative Play Count as an optional local history source; Lyrion Display as a visual companion. |
 | Explore Musical Connections | ListenBrainz versus Last.fm, MBID requirements, Pro-backed keys, and offline artist information. |
 | Your Music, Anywhere, Under Your Control | Local listening history, optional online data acquisition, Android/Apple controls and optional dedicated display on a reachable local network. |
-| Plugins and FAQ | Link to the relevant external projects and their support documentation; clearly separate them from this collection. |
+| Plugins and Q&A | Link to the relevant external projects and their support documentation; clearly separate them from this collection. |
 
 ## 8. Visual documentation strategy
 
@@ -640,7 +640,7 @@ Start with approximately **13 content pages**, plus a sidebar and footer.
 | Rediscover Your Music | All Library Signals scenarios; optional Alternative Play Count and Now Playing display examples |
 | Explore Musical Connections | ListenBrainz and Last.fm guidance, combined guidance, MBIDs, Pro requirements and offline listening |
 | Your Music, Anywhere, Under Your Control | Raspberry Pi, travel, internet-independent listening, local data and privacy; optional external artist preparation and local Now Playing display |
-| Plugins and FAQ | Plugin references, limitations, troubleshooting and links to related third-party projects |
+| Plugins and Q&A | Plugin references, limitations, troubleshooting and links to related third-party projects |
 
 Use MkDocs navigation and its shared page layout for consistent navigation. The following structure was originally planned for a Wiki; translate it into site navigation rather than publishing Wiki-specific files. Add a small **Related projects** sidebar section linking to Lyrion Display and to the Build your Lyrion setup section for relevant external plugins and recommended clients; keep these distinct from the collection's plugin reference. No additional content page is required for this companion app. Split topics into dedicated pages later as content grows, without changing the overall architecture.
 

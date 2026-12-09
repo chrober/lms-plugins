@@ -1,4 +1,4 @@
-# Plugins and frequently asked questions
+# Plugins and Q&A
 
 ## The collection at a glance
 
@@ -15,7 +15,7 @@
 | [Bliss Guidance: ListenBrainz](https://github.com/chrober/lms-guidance-listenbrainz) | [Explore musical connections](explore-musical-connections.md), [offline preparation](your-music-anywhere.md) |
 | [Bliss Guidance: Last.fm](https://github.com/chrober/lms-guidance-lastfm) | [Explore musical connections](explore-musical-connections.md), [offline preparation](your-music-anywhere.md) |
 
-## Frequently asked questions
+## Questions and answers { #frequently-asked-questions }
 
 ### Do I need all five plugins?
 
