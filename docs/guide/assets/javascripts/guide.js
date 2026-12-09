@@ -1,6 +1,6 @@
 /* Local mobile illustration alternatives; no external dependencies. */
 (function () {
-  const variants = new Set(["listening-moods.svg", "rediscovery-signals.svg", "musical-connections.svg", "queue-guided-ranking.svg"]);
+  const variants = new Set(["listening-moods.svg", "rediscovery-signals.svg", "musical-connections.svg", "queue-guided-ranking.svg", "playlist-reorder.svg", "playlist-bridges.svg", "playlist-extension.svg", "queue-upcoming.svg", "route-direct.svg", "route-return.svg", "route-append.svg", "continuous-mixing.svg", "queue-actions.svg"]);
   function prepareFigures() {
     document.querySelectorAll("figure.guide-figure").forEach(function (figure) {
       if (figure.dataset.variantsReady) return;

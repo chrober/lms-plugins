@@ -6,7 +6,7 @@ You don't have to find another two hours of music by hand. Use the songs you hav
 
 <figure class="guide-figure" markdown="1">
 ![A short playlist of four songs grows into a longer sequence with four added tracks; all four originals remain.](assets/images/playlist-extension.svg)
-<figcaption>Gray represents your original choices; blue represents additional tracks. The example is illustrative, not a measured optimization result.</figcaption>
+<figcaption>Neutral rows are your original choices; teal rows are added tracks. Track counts and durations are illustrative, not measured optimization results.</figcaption>
 </figure>
 
 ## Choose how much music you want

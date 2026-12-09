@@ -29,7 +29,7 @@ Sometimes the order of your songs matters. Perhaps the first song sets the scene
 
 <figure class="guide-figure" markdown="1">
 ![Original sequence A, B, C, D stays in that order; added tracks X and Y bridge two gaps](assets/images/playlist-bridges.svg)
-<figcaption>Added songs are shown in blue; gray songs are your original choices. A bridge is an addition, not a replacement. Actual results depend on eligible tracks and constraints.</figcaption>
+<figcaption>Teal rows are added bridges; neutral rows are your original choices. A bridge is an addition, not a replacement. Actual results depend on eligible tracks and constraints.</figcaption>
 </figure>
 
 ### Try it

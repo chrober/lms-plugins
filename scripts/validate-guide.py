@@ -14,7 +14,7 @@ REQUIRED = {
     "make-your-playlists-flow": ["playlist-reorder.svg", "playlist-bridges.svg"],
     "rediscover-your-music": ["rediscovery-signals.svg", "bliss-first.svg"],
     "extend-your-playlists": ["playlist-extension.svg"],
-    "improve-your-player-queue": ["queue-upcoming.svg"],
+    "improve-your-player-queue": ["queue-upcoming.svg", "queue-actions.svg"],
     "take-a-musical-journey": ["route-direct.svg", "route-return.svg", "route-append.svg"],
     "keep-the-music-playing": ["continuous-mixing.svg", "artist-repeats.svg"],
     "music-for-every-season": ["listening-moods.svg", "player-library-sync.svg", "christmas-exception.svg"],
@@ -69,7 +69,7 @@ for article, images in REQUIRED.items():
         except ET.ParseError as exc:
             errors.append(f"Invalid SVG {path}: {exc}")
 
-for image in ("listening-moods-mobile.svg", "rediscovery-signals-mobile.svg", "musical-connections-mobile.svg", "queue-guided-ranking-mobile.svg"):
+for image in ("listening-moods-mobile.svg", "rediscovery-signals-mobile.svg", "musical-connections-mobile.svg", "queue-guided-ranking-mobile.svg", "playlist-reorder-mobile.svg", "playlist-bridges-mobile.svg", "playlist-extension-mobile.svg", "queue-upcoming-mobile.svg", "route-direct-mobile.svg", "route-return-mobile.svg", "route-append-mobile.svg", "continuous-mixing-mobile.svg", "queue-actions-mobile.svg"):
     path = GUIDE / "assets" / "images" / image
     try:
         root = ET.parse(path).getroot()

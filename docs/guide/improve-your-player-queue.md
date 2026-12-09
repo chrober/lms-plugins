@@ -6,7 +6,7 @@ Sometimes you don't want to create a new playlist or interrupt the music. You si
 
 <figure class="guide-figure" markdown="1">
 ![Before: played track P, current track Now and upcoming A B C. After: the played and current tracks stay in place while upcoming C A B are reordered.](assets/images/queue-upcoming.svg)
-<figcaption>The green track keeps playing; gray past entries stay untouched. Only the upcoming segment is replaced in this example.</figcaption>
+<figcaption>The sage row keeps playing; past entries stay untouched. Only the upcoming segment is replaced in this example.</figcaption>
 </figure>
 
 ## Improve what's coming next
@@ -29,6 +29,11 @@ The current track and playback state are preserved. If the player has advanced w
 | **Replace queue** | Replace the entire queue; playback starts only if the corresponding option is checked. |
 | **Append to queue** | Add the result to the end of the queue. |
 | **Play next** | Insert the result after the current track. |
+
+<figure class="guide-figure" markdown="1">
+![Four examples using result tracks X and Y: replace upcoming, replace queue, append to queue and play next.](assets/images/queue-actions.svg)
+<figcaption>The same result can be applied in different places in your queue. Replace queue does not automatically start playback unless the option is checked.</figcaption>
+</figure>
 
 The editor also supports the full queue and **Use now-playing and upcoming tracks** as source options. Source scope and output action are different decisions: first select what to work with, then choose where the result belongs.
 
