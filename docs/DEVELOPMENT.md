@@ -1,6 +1,6 @@
 # User guide development
 
-All thirteen planned articles of the [editorial concept](WIKI_CONCEPT.md) now have a first complete content draft, navigation and conceptual graphics. They are reviewable through a public Pages preview, but not approved for final publication until the live UI and visual review is complete.
+All fourteen articles of the [editorial concept](WIKI_CONCEPT.md) now have a first complete content draft, navigation and conceptual graphics. They are reviewable through a public Pages preview, but not approved for final publication until the live UI and visual review is complete.
 
 ## Preview locally
 
@@ -31,7 +31,7 @@ Open http://localhost:8000/. Serve the files rather than opening the HTML direct
 
 ## Review checklist
 
-- Read all thirteen pages on desktop and a narrow mobile viewport; review navigation, search and both themes.
+- Read all fourteen pages on desktop and a narrow mobile viewport; review navigation, search and both themes.
 - Confirm the actual workflow and wording against the plugin versions installed on a Lyrion 9.1 test server.
 - Review each custom SVG for clear labels and appropriate simplification. No graphs are measured optimization results.
 - Capture actual screenshots for the first release: Better Call Bliss Extras editor (source/strategy), read-only preview showing reorder and bridging; Library Signals settings and host enablement, the Bliss (Lab) DSTM selector; the duration controls and queue outputs; the three Material route actions; the virtual-library creator, library picker, the four-mode synchronization selector and separate queue-transfer option in Lab 0.11.4 or later, the Material conflict notice if applicable, and Christmas exception; the preference survey and learned matrix controls; ListenBrainz and Last.fm provider choices, MusicBrainz ID coverage, Pro-backed Last.fm source, offline preparation and coverage settings. Capture at a readable scale, anonymize player names, local addresses and private library content when necessary, and give each image useful alt text.
@@ -55,9 +55,9 @@ The existing plugin feed, validation workflow and other Pages projects are indep
 
 ## Editorial and visual revision
 
-The guide now has 14 articles, including a separate seasonal listening page. The home page leads with listening scenarios. The desktop illustrations remain local SVGs; three have narrow-screen versions selected at up to 600px. Dark mode deliberately retains the readable light illustration palettes with a subtle outline rather than inverting semantic colors. Check home headings, seasonal navigation, mobile artwork, and theme switching in the browser before publication. Genuine plugin screenshots remain outstanding.
+The guide now has 14 articles, including a separate seasonal listening page. The home page leads with listening scenarios. The desktop illustrations remain local SVGs; functional track-list diagrams and selected pictorial illustrations have narrow-screen versions selected at up to 600px. Dark mode deliberately retains the readable light illustration palettes with a subtle outline rather than inverting semantic colors. Check home headings, seasonal navigation, mobile artwork, and theme switching in the browser before publication. Genuine plugin screenshots remain outstanding.
 
-- Visual review: compare the seasonal, rediscovery and portable icon artwork against the approved warm, flowing icon style. Verify the same motifs on mobile and desktop, the repeated Christmas motif, and unchanged semantic colors in sequence diagrams. The generated reference artwork has been translated into editable SVG shapes rather than embedded as a raster image.
+- Visual review: compare the seasonal, rediscovery and portable icon artwork against the approved warm, flowing icon style. Verify the same motifs on mobile and desktop, the repeated Christmas motif, and unchanged semantic colors in sequence diagrams. The approved original pictorial raster artwork is embedded in the SVG containers; preserve it unchanged.
 
 - Functional diagram style: inspect warm gradients, text contrast, legends, and explicit arrowheads in both desktop and narrow-screen variants. Verify track IDs, bar heights, arrow directions and optional/dashed relationships against the preceding versions. Preserve approved raster artwork unchanged.
 
@@ -71,3 +71,7 @@ Use this inline HTML inside an existing paragraph, list item or admonition. Keep
 ```
 
 Check wrapping at a narrow viewport and both color schemes; verify numbered lists remain intact. Breadcrumb text substitutes for settings-location screenshots, while genuine workflow screenshots can still be useful.
+
+## Track-list illustration standard
+
+Use recognizable vertically stacked track rows for playlist and queue workflows: stable track identities, consistent cover placeholders, position or rank, and concise role labels. Neutral means original/upcoming, sage means current playback, muted gray means played or excluded (label the distinction), teal means new/bridge or the highlighted preferred candidate, and terracotta means destination. Preserve the same illustrative characteristic per track in reorder comparisons. Show base/guided rankings only as conceptual examples, not measured scores or a claim that the host always performs a strict sort. Guidance contributes signals; the host enforces constraints and selects. Show DSTM as successive queue states and distinguish it from fixed-reference playlist extension. Keep mobile alternatives readable and preserve all semantic information. Actual controls are not simulated screenshots. Use the existing mobile figure switch and validator; check desktop/mobile and both themes in the browser.

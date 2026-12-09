@@ -67,6 +67,11 @@ Choose Summer for one room and Jazz for another independent player. Changing lib
 
 Moving from the living room to the kitchen? Material already lets you copy, move or swap player queues. With Lab's optional queue-transfer setting, the library can follow the queue too. The destination adopts the source library when copying or moving; when swapping, both libraries follow their queues. The source player's library stays unchanged after a move.
 
+<figure class="guide-figure" markdown="1">
+![A Christmas queue is copied from Living room to Kitchen; the destination adopts the Christmas library while the source retains its library.](assets/images/queue-library-transfer.svg)
+<figcaption>With the optional queue-transfer setting enabled, the library can follow a copied queue. Moving keeps the source library; swapping exchanges the libraries together with the queues.</figcaption>
+</figure>
+
 Enable <span class="settings-path"><span class="settings-segment">Bliss Mixer Lab</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Experimental settings</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Material and player libraries</span><span class="settings-separator" aria-hidden="true">›</span><span class="settings-segment">Carry player libraries with queues copied, moved or swapped in Material</span></span>, keep Material's own player-library setting disabled, save and reload your Material clients. Your Christmas session can then continue in another room with the same library for subsequent selections. Queue transfers have been tested against independent players through the integration; verification in the Material UI and with synchronized players is still outstanding.
 
 !!! note "The library is a boundary, not a guarantee"

@@ -49,8 +49,8 @@ Try the other signals in the same way. For a hidden-gems session, favor lower pl
 ## What changes — and what doesn't?
 
 <figure class="guide-figure" markdown="1">
-![Acoustic eligibility is established before listening history guides the choice of a candidate](assets/images/bliss-first.svg)
-<figcaption>Library Signals favors suitable choices; it does not force any particular track to appear.</figcaption>
+![Four suitable tracks are ranked before and after optional last-played guidance; Track G was last played 18 months ago and moves from rank three to rank one.](assets/images/bliss-first.svg)
+<figcaption>Illustrative last-played preferences within the eligible candidate pool. Library Signals favors suitable choices; it does not force a particular track to appear.</figcaption>
 </figure>
 
 Library Signals gives overlooked songs a better chance whenever they fit the music. See [how Bliss and guidance work together](understanding-bliss.md#sound-first-additional-knowledge-second).

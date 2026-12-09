@@ -5,7 +5,7 @@
 Sound is one way of finding connections between songs. ListenBrainz and Last.fm provide another: relationships between artists and individual tracks. Optional guidance lets Better Call Bliss and Bliss Mixer Lab use that knowledge alongside acoustic similarity.
 
 <figure class="guide-figure" markdown="1">
-![A reference song has several musically suitable local candidates; an additional artist or track relationship can favor one, while a related but ineligible track remains outside the selection.](assets/images/musical-connections.svg)
+![Four eligible local tracks in base and guided rank order; a related artist can move Track G from rank three to rank one. Ineligible tracks cannot enter the pool.](assets/images/musical-connections.svg)
 <figcaption>Illustrative relationships only. Additional knowledge never makes an ineligible track eligible.</figcaption>
 </figure>
 
@@ -48,7 +48,7 @@ Both guidance providers work with the music you already own, following the [soun
 ## Related music you haven't heard in a while
 
 <figure class="guide-figure" markdown="1">
-![Acoustic eligibility comes first, then optional listening-history and artist or track relationship guidance can jointly influence which suitable song is preferred.](assets/images/combined-guidance.svg)
+![Four eligible tracks with illustrative base rank, listening history, artist similarity and guided rank; the host can favor Track G.](assets/images/combined-guidance.svg)
 <figcaption>Combine preferences within the same eligible local pool. No provider operates as an independent mixer.</figcaption>
 </figure>
 
