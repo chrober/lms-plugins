@@ -112,29 +112,29 @@
       <category>playlists</category>
       <target>windows</target>
     </plugin>
-    <plugin name="BlissMixerLab" version="0.11.8" minTarget="9.0" maxTarget="*">
+    <plugin name="BlissMixerLab" version="0.11.9" minTarget="9.0" maxTarget="*">
       <title lang="EN">Bliss Mixer Lab</title>
       <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
-      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.8/lms-blissmixer-lab-linux-0.11.8.zip</url>
-      <sha>cbc8e7d0748650df1d7599fe720e2a563a5bab5c</sha>
+      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.9/lms-blissmixer-lab-linux-0.11.9.zip</url>
+      <sha>4d535dccc91e0f69c2e780f1a2898a37719c6dd7</sha>
       <creator>Christoph O'Bermair</creator>
       <category>playlists</category>
       <target>unix</target>
     </plugin>
-    <plugin name="BlissMixerLab" version="0.11.8" minTarget="9.0" maxTarget="*">
+    <plugin name="BlissMixerLab" version="0.11.9" minTarget="9.0" maxTarget="*">
       <title lang="EN">Bliss Mixer Lab</title>
       <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
-      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.8/lms-blissmixer-lab-mac-0.11.8.zip</url>
-      <sha>b0b158270a8d930db7768a770f13eb10122ec462</sha>
+      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.9/lms-blissmixer-lab-mac-0.11.9.zip</url>
+      <sha>4d8f9bba9584f88726fb810bff6db02b8855339f</sha>
       <creator>Christoph O'Bermair</creator>
       <category>playlists</category>
       <target>mac</target>
     </plugin>
-    <plugin name="BlissMixerLab" version="0.11.8" minTarget="9.0" maxTarget="*">
+    <plugin name="BlissMixerLab" version="0.11.9" minTarget="9.0" maxTarget="*">
       <title lang="EN">Bliss Mixer Lab</title>
       <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
-      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.8/lms-blissmixer-lab-windows-0.11.8.zip</url>
-      <sha>3c598a14018bf6536519897b78080026331260a9</sha>
+      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.9/lms-blissmixer-lab-windows-0.11.9.zip</url>
+      <sha>816cc963552ab72ba640cdb80d9d5d41698061f5</sha>
       <creator>Christoph O'Bermair</creator>
       <category>playlists</category>
       <target>windows</target>
