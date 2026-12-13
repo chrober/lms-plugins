@@ -4,33 +4,6 @@
     <title lang="EN">chrober's LMS Plugins</title>
   </details>
   <plugins>
-    <plugin name="ListenBrainzGuidance" version="0.1.0" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: ListenBrainz</title>
-      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.0/lms-guidance-listenbrainz-linux-0.1.0.zip</url>
-      <sha>dc9e039c521b51f13b5369848ea09c2873476073</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>unix</target>
-    </plugin>
-    <plugin name="ListenBrainzGuidance" version="0.1.0" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: ListenBrainz</title>
-      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.0/lms-guidance-listenbrainz-mac-0.1.0.zip</url>
-      <sha>4d1c8695daaf0d433a982c31321490bf866648f4</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>mac</target>
-    </plugin>
-    <plugin name="ListenBrainzGuidance" version="0.1.0" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: ListenBrainz</title>
-      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.0/lms-guidance-listenbrainz-windows-0.1.0.zip</url>
-      <sha>0f5539aa74f332a95da5dd4c0221e9864ff71d4d</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>windows</target>
-    </plugin>
     <plugin name="BetterCallBliss" version="0.22.22" minTarget="8.5" maxTarget="*">
       <title lang="EN">Better Call Bliss</title>
       <desc lang="EN">Playlist Breaking Bad? Better Call Bliss. Optimize saved playlists using Bliss analysis, repeat constraints, and optional Last.fm evidence.</desc>
@@ -135,6 +108,33 @@
       <desc lang="EN">Optional listening and library signals for compatible Bliss hosts.</desc>
       <url>https://github.com/chrober/lms-guidance-library-signals/releases/download/0.3.12/lms-guidance-library-signals-windows-0.3.12.zip</url>
       <sha>d87675b564f4cc8bcba53750e764325fed659d1f</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>windows</target>
+    </plugin>
+    <plugin name="ListenBrainzGuidance" version="0.1.1" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: ListenBrainz</title>
+      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.1/lms-guidance-listenbrainz-linux-0.1.1.zip</url>
+      <sha>949c6efc82f3202c0d5772811d245964686a9282</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>unix</target>
+    </plugin>
+    <plugin name="ListenBrainzGuidance" version="0.1.1" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: ListenBrainz</title>
+      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.1/lms-guidance-listenbrainz-mac-0.1.1.zip</url>
+      <sha>260694bcd6e5a508737cd8b23e4bde596b05e8aa</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>mac</target>
+    </plugin>
+    <plugin name="ListenBrainzGuidance" version="0.1.1" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: ListenBrainz</title>
+      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.1/lms-guidance-listenbrainz-windows-0.1.1.zip</url>
+      <sha>d4e718a821145704f587dd2298b3e3f201f9d357</sha>
       <creator>Christoph O'Bermair</creator>
       <category>playlists</category>
       <target>windows</target>
