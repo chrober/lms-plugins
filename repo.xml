@@ -139,5 +139,13 @@
       <category>playlists</category>
       <target>windows</target>
     </plugin>
+    <plugin name="RaopBridgeExtras" version="0.1.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Airplay Bridge Extras</title>
+      <desc lang="EN">Optional enhancements for the AirPlay bridge.</desc>
+      <url>https://github.com/chrober/lms-raopbridge-extras/releases/download/v0.1.0/lms-raopbridge-extras-0.1.0.zip</url>
+      <sha>97ae2511deb170cc771172c85a23feddeff9441a</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>hardware</category>
+    </plugin>
   </plugins>
 </extensions>
