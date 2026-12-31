@@ -4,141 +4,6 @@
     <title lang="EN">chrober's LMS Plugins</title>
   </details>
   <plugins>
-    <plugin name="BetterCallBliss" version="0.22.22" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Better Call Bliss</title>
-      <desc lang="EN">Playlist Breaking Bad? Better Call Bliss. Optimize saved playlists using Bliss analysis, repeat constraints, and optional Last.fm evidence.</desc>
-      <url>https://github.com/chrober/lms-better-call-bliss/releases/download/0.22.22/lms-better-call-bliss-linux-0.22.22.zip</url>
-      <sha>5a7170e0681fd402f49f9800a58b68a8560c5da9</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>unix</target>
-    </plugin>
-    <plugin name="BetterCallBliss" version="0.22.22" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Better Call Bliss</title>
-      <desc lang="EN">Playlist Breaking Bad? Better Call Bliss. Optimize saved playlists using Bliss analysis, repeat constraints, and optional Last.fm evidence.</desc>
-      <url>https://github.com/chrober/lms-better-call-bliss/releases/download/0.22.22/lms-better-call-bliss-mac-0.22.22.zip</url>
-      <sha>1eea3245b3159ee9e5a3d938c1c9345d02ee5aa9</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>mac</target>
-    </plugin>
-    <plugin name="BetterCallBliss" version="0.22.22" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Better Call Bliss</title>
-      <desc lang="EN">Playlist Breaking Bad? Better Call Bliss. Optimize saved playlists using Bliss analysis, repeat constraints, and optional Last.fm evidence.</desc>
-      <url>https://github.com/chrober/lms-better-call-bliss/releases/download/0.22.22/lms-better-call-bliss-windows-0.22.22.zip</url>
-      <sha>6377f1738848b29e0cbb62d3fb05b8ecd442a1b1</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>windows</target>
-    </plugin>
-    <plugin name="BlissMixerLab" version="0.11.10" minTarget="9.0" maxTarget="*">
-      <title lang="EN">Bliss Mixer Lab</title>
-      <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
-      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.10/lms-blissmixer-lab-linux-0.11.10.zip</url>
-      <sha>6b9529338211c6b6a547ac5f13b1149145697311</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>unix</target>
-    </plugin>
-    <plugin name="BlissMixerLab" version="0.11.10" minTarget="9.0" maxTarget="*">
-      <title lang="EN">Bliss Mixer Lab</title>
-      <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
-      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.10/lms-blissmixer-lab-mac-0.11.10.zip</url>
-      <sha>1fdb2c1af208c519475bdeaf5c5638dcb2e25082</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>mac</target>
-    </plugin>
-    <plugin name="BlissMixerLab" version="0.11.10" minTarget="9.0" maxTarget="*">
-      <title lang="EN">Bliss Mixer Lab</title>
-      <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
-      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.11.10/lms-blissmixer-lab-windows-0.11.10.zip</url>
-      <sha>ff9655f86f73a02654991321dd642711605236db</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>windows</target>
-    </plugin>
-    <plugin name="LastFmGuidance" version="0.3.12" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: Last.fm</title>
-      <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.3.12/lms-guidance-lastfm-linux-0.3.12.zip</url>
-      <sha>6a0f63e1bb4345c04d2269c2a51c4f64a70bcada</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>unix</target>
-    </plugin>
-    <plugin name="LastFmGuidance" version="0.3.12" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: Last.fm</title>
-      <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.3.12/lms-guidance-lastfm-mac-0.3.12.zip</url>
-      <sha>1e8246258eaad9225077e93ac51fa9d89c93d0cc</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>mac</target>
-    </plugin>
-    <plugin name="LastFmGuidance" version="0.3.12" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: Last.fm</title>
-      <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.3.12/lms-guidance-lastfm-windows-0.3.12.zip</url>
-      <sha>1ce4022021e426f45d6d585efaf81413f169b28b</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>windows</target>
-    </plugin>
-    <plugin name="LibrarySignals" version="0.3.12" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: Library Signals</title>
-      <desc lang="EN">Optional listening and library signals for compatible Bliss hosts.</desc>
-      <url>https://github.com/chrober/lms-guidance-library-signals/releases/download/0.3.12/lms-guidance-library-signals-linux-0.3.12.zip</url>
-      <sha>bc31ddc16a16e5c4271dd74e951f5ed818e367f7</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>unix</target>
-    </plugin>
-    <plugin name="LibrarySignals" version="0.3.12" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: Library Signals</title>
-      <desc lang="EN">Optional listening and library signals for compatible Bliss hosts.</desc>
-      <url>https://github.com/chrober/lms-guidance-library-signals/releases/download/0.3.12/lms-guidance-library-signals-mac-0.3.12.zip</url>
-      <sha>64592fd5121707c6f5e106a3018c31aab47032ab</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>mac</target>
-    </plugin>
-    <plugin name="LibrarySignals" version="0.3.12" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: Library Signals</title>
-      <desc lang="EN">Optional listening and library signals for compatible Bliss hosts.</desc>
-      <url>https://github.com/chrober/lms-guidance-library-signals/releases/download/0.3.12/lms-guidance-library-signals-windows-0.3.12.zip</url>
-      <sha>d87675b564f4cc8bcba53750e764325fed659d1f</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>windows</target>
-    </plugin>
-    <plugin name="ListenBrainzGuidance" version="0.1.1" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: ListenBrainz</title>
-      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.1/lms-guidance-listenbrainz-linux-0.1.1.zip</url>
-      <sha>949c6efc82f3202c0d5772811d245964686a9282</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>unix</target>
-    </plugin>
-    <plugin name="ListenBrainzGuidance" version="0.1.1" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: ListenBrainz</title>
-      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.1/lms-guidance-listenbrainz-mac-0.1.1.zip</url>
-      <sha>260694bcd6e5a508737cd8b23e4bde596b05e8aa</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>mac</target>
-    </plugin>
-    <plugin name="ListenBrainzGuidance" version="0.1.1" minTarget="8.5" maxTarget="*">
-      <title lang="EN">Bliss Guidance: ListenBrainz</title>
-      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.1.1/lms-guidance-listenbrainz-windows-0.1.1.zip</url>
-      <sha>d4e718a821145704f587dd2298b3e3f201f9d357</sha>
-      <creator>Christoph O'Bermair</creator>
-      <category>playlists</category>
-      <target>windows</target>
-    </plugin>
     <plugin name="RaopBridgeExtras" version="0.1.1" minTarget="8.5" maxTarget="*">
       <title lang="EN">AirPlay Bridge Extras</title>
       <desc lang="EN">Optional enhancements for the AirPlay bridge.</desc>
@@ -146,6 +11,141 @@
       <sha>32ee4d171e4a35941d0db4c1103b74611226ac30</sha>
       <creator>Christoph O'Bermair</creator>
       <category>hardware</category>
+    </plugin>
+    <plugin name="LibrarySignals" version="0.4.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: Library Signals</title>
+      <desc lang="EN">Optional listening and library signals for compatible Bliss hosts.</desc>
+      <url>https://github.com/chrober/lms-guidance-library-signals/releases/download/0.4.0/lms-guidance-library-signals-linux-0.4.0.zip</url>
+      <sha>0fa44d1cb4672eb3183884f88b48acbf67495936</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>unix</target>
+    </plugin>
+    <plugin name="LibrarySignals" version="0.4.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: Library Signals</title>
+      <desc lang="EN">Optional listening and library signals for compatible Bliss hosts.</desc>
+      <url>https://github.com/chrober/lms-guidance-library-signals/releases/download/0.4.0/lms-guidance-library-signals-mac-0.4.0.zip</url>
+      <sha>a1ce8dadf874708483acd8e99cb6e3f5a2a6b308</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>mac</target>
+    </plugin>
+    <plugin name="LibrarySignals" version="0.4.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: Library Signals</title>
+      <desc lang="EN">Optional listening and library signals for compatible Bliss hosts.</desc>
+      <url>https://github.com/chrober/lms-guidance-library-signals/releases/download/0.4.0/lms-guidance-library-signals-windows-0.4.0.zip</url>
+      <sha>516a79c9e22db0bca54a66532ed5da679a45f6b1</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>windows</target>
+    </plugin>
+    <plugin name="ListenBrainzGuidance" version="0.2.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: ListenBrainz</title>
+      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.2.0/lms-guidance-listenbrainz-linux-0.2.0.zip</url>
+      <sha>f37f4ae9cab9bdcbd4ffb2841739388c2464e21b</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>unix</target>
+    </plugin>
+    <plugin name="ListenBrainzGuidance" version="0.2.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: ListenBrainz</title>
+      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.2.0/lms-guidance-listenbrainz-mac-0.2.0.zip</url>
+      <sha>91467a96cb4df9cd5765e0eefd35ad5827de4854</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>mac</target>
+    </plugin>
+    <plugin name="ListenBrainzGuidance" version="0.2.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: ListenBrainz</title>
+      <desc lang="EN">Optional ListenBrainz similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-listenbrainz/releases/download/v0.2.0/lms-guidance-listenbrainz-windows-0.2.0.zip</url>
+      <sha>f13c3ec97c7db11a51f7c69cd9cb70aaa12f698b</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>windows</target>
+    </plugin>
+    <plugin name="BetterCallBliss" version="0.23.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Better Call Bliss</title>
+      <desc lang="EN">Playlist Breaking Bad? Better Call Bliss. Optimize saved playlists using Bliss analysis, repeat constraints, and optional Last.fm evidence.</desc>
+      <url>https://github.com/chrober/lms-better-call-bliss/releases/download/0.23.0/lms-better-call-bliss-linux-0.23.0.zip</url>
+      <sha>c78e9e7e19430c325356dbe8520ec141d19ccfe4</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>unix</target>
+    </plugin>
+    <plugin name="BetterCallBliss" version="0.23.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Better Call Bliss</title>
+      <desc lang="EN">Playlist Breaking Bad? Better Call Bliss. Optimize saved playlists using Bliss analysis, repeat constraints, and optional Last.fm evidence.</desc>
+      <url>https://github.com/chrober/lms-better-call-bliss/releases/download/0.23.0/lms-better-call-bliss-mac-0.23.0.zip</url>
+      <sha>4966192af139a12191f5df1d851eaaf0ac03125b</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>mac</target>
+    </plugin>
+    <plugin name="BetterCallBliss" version="0.23.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Better Call Bliss</title>
+      <desc lang="EN">Playlist Breaking Bad? Better Call Bliss. Optimize saved playlists using Bliss analysis, repeat constraints, and optional Last.fm evidence.</desc>
+      <url>https://github.com/chrober/lms-better-call-bliss/releases/download/0.23.0/lms-better-call-bliss-windows-0.23.0.zip</url>
+      <sha>8b559fa9068e6ac8efb326164689db47dbdd7fed</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>windows</target>
+    </plugin>
+    <plugin name="LastFmGuidance" version="0.4.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: Last.fm</title>
+      <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.0/lms-guidance-lastfm-linux-0.4.0.zip</url>
+      <sha>7f7e757f2e9d2faa721791632d6defc19fd3c616</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>unix</target>
+    </plugin>
+    <plugin name="LastFmGuidance" version="0.4.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: Last.fm</title>
+      <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.0/lms-guidance-lastfm-mac-0.4.0.zip</url>
+      <sha>0a9f5dbc68f25a9045d65b6fe7a444a67d133637</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>mac</target>
+    </plugin>
+    <plugin name="LastFmGuidance" version="0.4.0" minTarget="8.5" maxTarget="*">
+      <title lang="EN">Bliss Guidance: Last.fm</title>
+      <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
+      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.0/lms-guidance-lastfm-windows-0.4.0.zip</url>
+      <sha>43f7bfb7c491f93d11c940230d520d6894290044</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>windows</target>
+    </plugin>
+    <plugin name="BlissMixerLab" version="0.12.0" minTarget="9.0" maxTarget="*">
+      <title lang="EN">Bliss Mixer Lab</title>
+      <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
+      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.12.0/lms-blissmixer-lab-linux-0.12.0.zip</url>
+      <sha>6307545d393404bcbd45d906386a453e66a3daac</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>unix</target>
+    </plugin>
+    <plugin name="BlissMixerLab" version="0.12.0" minTarget="9.0" maxTarget="*">
+      <title lang="EN">Bliss Mixer Lab</title>
+      <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
+      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.12.0/lms-blissmixer-lab-mac-0.12.0.zip</url>
+      <sha>b40d64360213238ec84b55c9f47e6c89842f5e4e</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>mac</target>
+    </plugin>
+    <plugin name="BlissMixerLab" version="0.12.0" minTarget="9.0" maxTarget="*">
+      <title lang="EN">Bliss Mixer Lab</title>
+      <desc lang="EN">Experimental and early-access extensions for Bliss Mixer</desc>
+      <url>https://github.com/chrober/lms-blissmixer-lab/releases/download/0.12.0/lms-blissmixer-lab-windows-0.12.0.zip</url>
+      <sha>c88f4b5bcf6a4c92a53f705ea91908c2f863a943</sha>
+      <creator>Christoph O'Bermair</creator>
+      <category>playlists</category>
+      <target>windows</target>
     </plugin>
   </plugins>
 </extensions>
