@@ -120,29 +120,29 @@
       <category>playlists</category>
       <target>windows</target>
     </plugin>
-    <plugin name="LastFmGuidance" version="0.4.1" minTarget="8.5" maxTarget="*">
+    <plugin name="LastFmGuidance" version="0.4.2" minTarget="8.5" maxTarget="*">
       <title lang="EN">Bliss Guidance: Last.fm</title>
       <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.1/lms-guidance-lastfm-linux-0.4.1.zip</url>
-      <sha>2c418c31e196d4ffd4f60aaa67b2d18a2949a102</sha>
+      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.2/lms-guidance-lastfm-linux-0.4.2.zip</url>
+      <sha>9e3076781bdc4e08346fd310ae93ab9b8dd7c3a5</sha>
       <creator>Christoph O'Bermair</creator>
       <category>playlists</category>
       <target>unix</target>
     </plugin>
-    <plugin name="LastFmGuidance" version="0.4.1" minTarget="8.5" maxTarget="*">
+    <plugin name="LastFmGuidance" version="0.4.2" minTarget="8.5" maxTarget="*">
       <title lang="EN">Bliss Guidance: Last.fm</title>
       <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.1/lms-guidance-lastfm-mac-0.4.1.zip</url>
-      <sha>fbfbb47fd34871bff2376f322387fefbce962411</sha>
+      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.2/lms-guidance-lastfm-mac-0.4.2.zip</url>
+      <sha>e134fa0342e799469cc06d3d2b91f607f19e50b7</sha>
       <creator>Christoph O'Bermair</creator>
       <category>playlists</category>
       <target>mac</target>
     </plugin>
-    <plugin name="LastFmGuidance" version="0.4.1" minTarget="8.5" maxTarget="*">
+    <plugin name="LastFmGuidance" version="0.4.2" minTarget="8.5" maxTarget="*">
       <title lang="EN">Bliss Guidance: Last.fm</title>
       <desc lang="EN">Optional Last.fm similarity guidance for compatible Bliss hosts</desc>
-      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.1/lms-guidance-lastfm-windows-0.4.1.zip</url>
-      <sha>0348228da51192b26f158f4d81f48e5d2f25f951</sha>
+      <url>https://github.com/chrober/lms-guidance-lastfm/releases/download/v0.4.2/lms-guidance-lastfm-windows-0.4.2.zip</url>
+      <sha>c5f144de772946ed19f478a4504c64e990fa0631</sha>
       <creator>Christoph O'Bermair</creator>
       <category>playlists</category>
       <target>windows</target>
